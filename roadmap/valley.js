@@ -6,19 +6,22 @@ window.Valley = (() => {
   const moving = [], fires = [], walkers = [];        // moving: fn(t, dt)
   const c = (h) => [(h >> 16 & 255) / 255, (h >> 8 & 255) / 255, (h & 255) / 255];
 
-  // id: [x, z, flat radius, label height, camera distance, camera yaw in degrees (0 = from the south)]
+  // id: [x, z, flat radius, label height, camera distance, camera yaw in degrees (0 = from the south), turn of the whole landmark in degrees]
   const PLACES = {
     hold: [0, -14, 33, 27, 88, 24], yard: [48, -6, 12, 8, 38, 20], town: [-40, 12, 17, 13, 50, -24], ember: [-13, 46, 11, 13, 40, 18], mason: [22, 40, 10, 11, 38, 24],
     mine: [62, -66, 13, 16, 46, -22], water: [-62, -24, 7, 13, 48, 48], slipway: [78, 24, 15, 17, 48, -28], folk: [-34, -84, 16, 15, 38, 14], stables: [-45, 47, 13, 9, 40, 24],
     ferry: [48, 84, 9, 15, 44, -34], boatyard: [12, 84, 10, 8, 38, 10], survey: [50, 50, 10, 8, 38, 26],
     magic: [-114, 6, 11, 33, 62, 42], cards: [-100, 56, 12, 15, 34, 14], paddock: [-62, 97, 14, 13, 48, -24], races: [114, -8, 11, 5.4, 24, -34], tailor: [84, 64, 10, 14, 42, 34],
-    hiring: [116, 38, 9, 10, 32, -32], incident: [98, -48, 10, 20, 46, -28]};
-  const SPARE = [[-20, 104], [-96, -34], [20, -96], [-2, -78], [118, 66]];   // used for new areas that have no model yet
+    hiring: [116, 38, 9, 10, 32, -32], incident: [98, -48, 10, 20, 46, -28],
+    trouble: [46, -39, 10, 9, 35, 18, 12], relics: [25, -66, 9, 8.4, 25, 24, 18], memories: [-2, -72, 10, 7.4, 25, -62, -58], together: [-32, 106, 10, 5, 26, 14, 8],
+    underworld: [-106, -30, 11, 12, 40, 38, 32], wounds: [-60, -103, 11, 13, 42, 22, 18], painter: [90, -78, 11, 17, 41, -24, -20]};
+  const SPARE = [[20, -98], [118, 66]];   // used for new areas that have no model yet
 
   // ---------------------------------------------------------------- land
   const RIVER = [[-96, -130, 4, 3.6], [-84, -88, 5, 3.4], [-76, -56, 9, 3.2], [-73, -38, 11, 3.2], [-73, -26, 7, 3.2], [-73, -25.5, 4, -1.3], [-76, -10, 4, -1.4], [-81, 8, 4, -1.4], [-78, 34, 4, -1.4], [-66, 56, 4.4, -1.5], [-44, 73, 5, -1.5], [-16, 88, 6, -1.6], [14, 108, 9, -1.6], [34, 118, 12, -1.6]];
   const LAKE = [40, 126, 36];
-  const ROADS = [[[0, 13], [0, 27], [4, 40], [6, 60], [12, 74]], [[0, 27], [-13, 32], [-13, 40]], [[-13, 32], [-28, 22], [-40, 22]], [[-28, 24], [-36, 36], [-42, 42]], [[4, 40], [16, 47]], [[0, 27], [24, 20], [46, 14], [70, 24]], [[36, 17], [48, 4]], [[46, 14], [42, 34], [46, 46]], [[42, 34], [36, 60], [46, 78]], [[46, 14], [86, 4], [104, -6]], [[86, 4], [104, 28], [112, 36]], [[70, 24], [78, 46], [82, 58]], [[86, 4], [84, -30], [92, -42]], [[84, -30], [74, -50], [64, -58]], [[-40, 14], [-54, 2], [-60, -16]], [[-28, 24], [-28, 2], [-34, -40], [-32, -70]], [[-40, 14], [-62, 18], [-80, 20], [-96, 16], [-106, 8]], [[-88, 18], [-92, 38], [-98, 48]], [[-42, 48], [-52, 62], [-58, 88]]];
+  const ROADS = [[[0, 13], [0, 27], [4, 40], [6, 60], [12, 74]], [[0, 27], [-13, 32], [-13, 40]], [[-13, 32], [-28, 22], [-40, 22]], [[-28, 24], [-36, 36], [-42, 42]], [[4, 40], [16, 47]], [[0, 27], [24, 20], [46, 14], [70, 24]], [[36, 17], [48, 4]], [[46, 14], [42, 34], [46, 46]], [[42, 34], [36, 60], [46, 78]], [[46, 14], [86, 4], [104, -6]], [[86, 4], [104, 28], [112, 36]], [[70, 24], [78, 46], [82, 58]], [[86, 4], [84, -30], [92, -42]], [[84, -30], [74, -50], [64, -58]], [[-40, 14], [-54, 2], [-60, -16]], [[-28, 24], [-28, 2], [-34, -40], [-32, -70]], [[-40, 14], [-62, 18], [-80, 20], [-96, 16], [-106, 8]], [[-88, 18], [-92, 38], [-98, 48]], [[-42, 48], [-52, 62], [-58, 88]],
+    [[84, -30], [66, -36], [54, -37]], [[64, -58], [48, -62], [33, -65]], [[-32, -70], [-20, -72], [-10, -72]], [[-58, 88], [-48, 102], [-40, 105]], [[-96, 16], [-97, -8], [-101, -20]], [[-34, -72], [-48, -90], [-54, -97]], [[92, -42], [90, -58], [90, -68]]];
   function nearLine(x, z, pts) {
     let best = [1e9, 0, 0];
     for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1], dx = b[0] - a[0], dz = b[1] - a[1], t = Math.max(0, Math.min(1, ((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz))), d = Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t); if (d < best[0]) best = [d, i, t]; }
@@ -35,6 +38,7 @@ window.Valley = (() => {
     for (const p of pads) h = lerp(p.y, h, smooth(p.r, p.r + 9, Math.hypot(x - p.x, z - p.z)));
     // moat round the hold
     const m = Math.max(Math.abs(x) - 24.5, Math.abs(z + 14) - 21.5); if (m > 0 && m < 8) h -= 3.4 * smooth(0, 1.6, m) * smooth(8, 6, m);
+    if (m > 7.4 && m < 16) h = Math.max(h, lerp(3.4, h, smooth(10, 16, m)));       // a bank, so the moat never stands above the grass
     const [d, i, t] = nearLine(x, z, RIVER), A = RIVER[i], B = RIVER[i + 1], hw = lerp(A[2], B[2], t), wy = lerp(A[3], B[3], t);
     const bank = wy + .9; if (d < hw + 12) h = Math.max(h, lerp(bank, h, smooth(hw + 3, hw + 12, d)));
     if (d < hw + 5) h = lerp(wy - 2.4, Math.max(h, bank), smooth(hw - 1.5, hw + 2.6, d));
@@ -46,7 +50,7 @@ window.Valley = (() => {
   function H(x, z) { const u = (x - G0) / GS, v = (z - G0) / GS, i = Math.max(0, Math.min(GN - 1, u | 0)), j = Math.max(0, Math.min(GN - 1, v | 0)), f = Math.max(0, Math.min(1, u - i)), g = Math.max(0, Math.min(1, v - j)), w = GN + 1; return lerp(lerp(grid[j * w + i], grid[j * w + i + 1], f), lerp(grid[(j + 1) * w + i], grid[(j + 1) * w + i + 1], f), g); }
 
   function makeLand(scene, places) {
-    for (const p of places) pads.push({x: p.x, z: p.z, r: p.r, y: padY[p.id] = p.id === 'hold' ? 4.4 : p.id === 'ferry' || p.id === 'boatyard' ? .5 : Math.max(.6, raw(p.x, p.z)), id: p.id});
+    for (const p of places) pads.push({x: p.x, z: p.z, r: p.r, y: padY[p.id] = p.id === 'hold' ? 4.4 : p.id === 'ferry' || p.id === 'boatyard' ? .5 : Math.max(p.id === 'trouble' ? 3.9 : .6, raw(p.x, p.z)), id: p.id});
     grid = new Float32Array((GN + 1) ** 2);
     for (let j = 0; j <= GN; j++) for (let i = 0; i <= GN; i++) grid[j * (GN + 1) + i] = land(G0 + i * GS, G0 + j * GS);
     const n = (GN + 1) ** 2, P = new Float32Array(n * 3), N = new Float32Array(n * 3), C = new Float32Array(n * 3), U = new Float32Array(n * 2), I = [];
@@ -83,7 +87,7 @@ window.Valley = (() => {
     b.build(scene, {mat: {scroll: [0, -.09], double: true}}); sea.build(scene, {mat: {scroll: [.015, .02]}});
     const f = new Batch(); for (let i = 0; i < 3; i++) f.quad('water', [-76.2 + i * 2.2, -1.5, -24.2], [-74.6 + i * 2.2, -1.5, -24.2], [-74.6 + i * 2.2, 3.4, -24.9], [-76.2 + i * 2.2, 3.4, -24.9], [1.5, 1.45, 1.4], [[0, 0], [1, 0], [1, 2], [0, 2]]);
     f.build(scene, {mat: {scroll: [0, .9], double: true}});
-    const mo = new Batch(); mo.box('water', 0, 2.2, -14, 62, .5, 56, [.8, .9, .95]); mo.build(scene, {mat: {scroll: [.01, .012]}});
+    const mo = new Batch(); mo.box('water', 0, 2.2, -14, 64.6, .5, 58.6, [.8, .9, .95]); mo.build(scene, {mat: {scroll: [.01, .012]}});
   }
   // ---------------------------------------------------------------- trees
   function makeTrees(scene, places) {
@@ -138,6 +142,29 @@ window.Valley = (() => {
   const spin = (o, axis, v) => { moving.push((t) => { o.rotation[axis] = t * v; }); return o; };
   function hen(g, x, z, s = 1, ghost, col = [1, .96, .88]) { if (!ghost) s *= .62; const b = new Batch(ghost); b.blob('wool', 0, .42, 0, .26, .24, .36, col, {n: 7, rough: .06}); b.blob('wool', 0, .5, -.34, .12, .24, .16, col, {n: 6, rough: .08}); b.cyl('wool', 0, .5, .26, .13, .09, .3, 6, col); b.blob('wool', 0, .86, .3, .11, .11, .12, col, {n: 6, rough: .03}); b.tri('flat', [[-.04, .85, .4], [.04, .85, .4], [0, .81, .55]], [1, .7, .2]); b.box('flat', 0, .93, .3, .04, .13, .16, [.85, .15, .1]); b.box('flat', 0, .7, .4, .05, .1, .04, [.85, .15, .1]); for (const q of [-.09, .09]) { b.box('flat', q, 0, 0, .04, .22, .04, [.95, .65, .2]); b.box('flat', q, 0, .06, .1, .03, .16, [.95, .65, .2]); b.box('flat', q * 1.1, .87, .36, .03, .04, .04, [.05, .05, .05]); }
     const m = new T.Group(); b.build(m, {double: true}); m.position.set(x, 0, z); m.scale.setScalar(s); g.add(m); const p = Math.random() * 20; moving.push(t => { const q = t + p, k = Math.floor(q / 1.7); m.rotation.y = Psx.hash(k, p) * TAU; m.rotation.x = Math.sin(q * 7) > .2 && k % 3 === 0 ? .55 : 0; }); return m; }
+
+  // ---------------------------------------------------------------- small helpers for the landmarks
+  /** a flat painted picture: draw(p, x) gets p(colour, x, y, w, h) and the 2D context */
+  let pics = 0; function picture(g, x, y, z, w, h, pw, ph, draw, ghost, ry = 0, rx = 0) {
+    const e = document.createElement('canvas'); e.width = pw; e.height = ph; const q = e.getContext('2d'); draw((col, a, b, u, v) => { q.fillStyle = col; q.fillRect(a, b, u, v); }, q); const tx = canvasTex(e), geo = new T.PlaneGeometry(w, h); geo.setAttribute('color', new T.Float32BufferAttribute(new Float32Array(12).fill(1.1), 3));
+    const m = new T.Mesh(geo, mat('flat', {ghost: ghost ? .2 : 0, solid: .97, double: true, map: tx, picture: pics++})); m.position.set(x, y, z); m.rotation.set(rx, ry, 0, 'YXZ'); g.add(m); return m;
+  }
+  const words = (q, t, x, y, size = 8, col = '#3a2018', font = 'monospace') => { q.fillStyle = col; q.font = `bold ${size}px ${font}`; q.textAlign = 'center'; q.fillText(t, x, y); };
+  /** swing an arm so the hand goes to a point given in the space of `on` */
+  const A1 = new T.Vector3(), A2 = new T.Vector3(), A3 = new T.Vector3(), Q1 = new T.Quaternion(), Q2 = new T.Quaternion(), Q3 = new T.Quaternion();
+  function reach(p, side, on, x, y, z) {
+    for (let q = on; q; q = q.parent) if (!q.visible) return; const B = p.userData.bones; on.updateWorldMatrix(true, false); const to = A3.set(x, y, z).applyMatrix4(on.matrixWorld);
+    for (const [a, b] of [['upperarm_', 'lowerarm_'], ['lowerarm_', 'hand_']]) { const m = B[a + side], k = B[b + side]; k.updateWorldMatrix(true, false); A1.setFromMatrixPosition(m.matrixWorld); A2.setFromMatrixPosition(k.matrixWorld).sub(A1).normalize(); Q1.setFromUnitVectors(A2, A1.negate().add(to).normalize()); m.getWorldQuaternion(Q2); m.parent.getWorldQuaternion(Q3).invert(); m.quaternion.copy(Q3.multiply(Q1).multiply(Q2)); }
+  }
+  /** a house that is only corner posts and string so far */
+  function stringHouse(b, w, d, h, rise, open) {
+    const str = [1.1, 1.05, .9], tab = c(0x5f9fd4), X = w / 2, Z = d / 2; chalk(b, [[-X, -Z], [X, -Z], [X, Z], [-X, Z]]);
+    for (const x of [-X, X]) { for (const z of [-Z, Z]) { b.box('plank', x, -.5, z, .2, h + .5, .2, [1.2, 1.05, .85]); b.box('cloth', x, h - .1, z, .26, .26, .26, tab); b.beam('cloth', [x, h, z], [x, h + rise, 0], .07, str); } b.beam('cloth', [x, h, -Z], [x, h, Z], .07, str); b.box('plank', x, -.5, 0, .16, h + rise + .5, .16, [1.2, 1.05, .85]); }
+    b.beam('cloth', [-X, h + rise, 0], [X, h + rise, 0], .07, str); for (const z of open ? [-Z] : [-Z, Z]) { b.beam('cloth', [-X, h, z], [X, h, z], .07, str); const n = Math.max(2, Math.round(w / 1.3)); for (let i = 0; i < n; i++) { const q = lerp(-X, X, (i + .5) / n); b.tri('cloth', [[q - .26, h, z + .03], [q + .26, h, z + .03], [q, h - .5, z + .03]], tab); b.tri('cloth', [[q + .26, h, z - .03], [q - .26, h, z - .03], [q, h - .5, z - .03]], tab); } }
+  }
+  function sword(b, L = 2, steel = [1.5, 1.5, 1.6]) {          // point down, tip at 0
+    b.beam('metal', [0, .3, 0], [0, L, 0], .2, steel, .06); b.tri('metal', [[-.1, .3, .03], [0, 0, 0], [.1, .3, .03]], steel); b.tri('metal', [[.1, .3, -.03], [0, 0, 0], [-.1, .3, -.03]], steel); b.box('metal', 0, L, 0, .84, .12, .16, S.gold); b.cyl('cloth', 0, L + .12, 0, .06, .06, .5, 6, S.red); b.blob('metal', 0, L + .7, 0, .12, .12, .12, S.gold, {n: 6, rough: .02});
+  }
 
   // ---------------------------------------------------------------- landmarks. g = group at the pad, b = solid batch
   const BUILD = {
@@ -259,6 +286,60 @@ window.Valley = (() => {
     },
     boatyard(g, b) { stakes(g, b, [[0, -7], [2.6, -4], [3.2, 0], [2.8, 4], [1.8, 6.6], [-1.8, 6.6], [-2.8, 4], [-3.2, 0], [-2.6, -4]]); for (let i = 0; i < 5; i++) b.box('bark', 0, 0, -4.4 + i * 2.2, 1.6, .5, .5, S.oak); b.beam('plank', [0, .6, 5.4], [0, .6, -5], .4, S.pale); b.beam('plank', [0, .6, -5], [0, 2.4, -7], .4, S.pale); chalk(b, [[-7, -5], [-4.6, -5], [-4.6, 1], [-7, 1]]); table(g, b, 6.4, 2); folk(g, {outfit: 'merchant_coat', hair: 'hair_short', face: 'face_13', anim: 'Idle_Talking_Loop'}, 6.2, 3.8, Math.PI); put(g, 'log_stackLarge', 7, -4, 3.6, .3); },
     survey(g, b) { stakes(g, b, [[-8, -6], [0, -6], [0, -1], [6, -1], [6, 6], [-8, 6]]); stakes(g, b, [[-8, 0], [-2, 0]], true); chalk(b, [[2, -7], [7, -7], [7, -3], [2, -3]]); chalk(b, [[-6, 2], [-3, 2], [-3, 5], [-6, 5]]); table(g, b, 2.6, 3); folk(g, {outfit: 'noble_robe', beard: 'beard_viking', hairCol: [.6, .6, .58], face: 'face_30', anim: 'Idle_Talking_Loop'}, 2.6, 5, Math.PI); folk(g, {outfit: 'peasant_tunic', female: true, hair: 'hair_long', face: 'face_40'}, -3.6, -4.2, 2); b.at(-5, 0, 4, 0, b => { for (const a of [0, 2.1, 4.2]) b.beam('plank', [0, 1.5, 0], [Math.cos(a) * .7, 0, Math.sin(a) * .7], .08, S.oak); b.beam('metal', [-.5, 1.5, -.2], [.6, 1.75, .3], .16, S.gold); }); },
+    trouble(g, b) {
+      // the same house three times over: what a village could grow into, in string
+      b.at(-7, 0, -4.6, .2, b => stringHouse(b, 3, 2.6, 1.9, 1.1)); b.at(-1.4, 0, -6, 0, b => stringHouse(b, 4.4, 3.4, 2.8, 1.6)); b.at(5.6, 0, -5.4, -.2, b => { stringHouse(b, 5.6, 4.2, 4.4, 2.2); });
+      // the market scales: bread one side, coin the other, never level for long
+      b.cyl('cobble', 0, -.2, 1.4, 1.2, 1, .5, 9, S.stone); b.cyl('bark', 0, .3, 1.4, .2, .13, 4, 7, S.oak); b.blob('metal', 0, 4.4, 1.4, .24, .24, .24, S.gold, {n: 7, rough: .02});
+      const arm = new T.Group(), k = new Batch(); k.beam('metal', [-2.3, 0, 0], [2.3, 0, 0], .17, S.gold); k.build(arm); arm.position.set(0, 4.15, 1.4); g.add(arm);
+      const pan = (fill) => { const m = new T.Group(), q = new Batch(); for (const a of [.5, 2.6, 4.7]) q.beam('metal', [0, 0, 0], [Math.cos(a) * .85, -1.9, Math.sin(a) * .85], .04, S.dark); q.cyl('metal', 0, -2.08, 0, .6, .95, .2, 12, S.gold, {base: true}); fill(q); q.build(m, {double: true}); g.add(m); return m; };
+      const bread = pan(q => { for (const [x, z, y] of [[-.3, .1, 0], [.35, -.15, .9], [0, .3, .4]]) q.at(x, -1.72 + y * .1, z, y, b => { b.blob('flat', 0, 0, 0, .42, .2, .22, [.8, .52, .26], {n: 8, rough: .06}); for (const s of [-.16, 0, .16]) b.beam('flat', [s - .04, .17, -.12], [s + .04, .17, .12], .05, [.96, .78, .5]); }); });
+      const coin = pan(q => { for (let i = 0; i < 26; i++) q.cyl('metal', Math.cos(i * 2.4) * .09 * (i % 7), -1.88 + Math.floor(i / 7) * .12, Math.sin(i * 2.4) * .09 * (i % 7), .2, .2, .08, 8, S.gold); });
+      moving.push(t => { const a = Math.sin(t * .5) * .2 + Math.sin(t * 1.7) * .03; arm.rotation.z = a; for (const [m, s] of [[bread, -1], [coin, 1]]) m.position.set(Math.cos(a) * 2.25 * s, 4.15 + Math.sin(a) * 2.25 * s, 1.4); });
+      // one field, half drowned in luck and half dried out
+      b.box('ground', -7.2, -.3, 4.6, 5.4, .42, 5, [.42, .29, .18]); b.box('ground', -5.85, -.29, 4.6, 2.72, .43, 5.02, [.74, .62, .42]); for (let i = 0; i < 7; i++) b.beam('flat', [-7.1 + i * .37, .16, 2.4 + (i * 7 % 5) * .8], [-6.7 + i * .33, .16, 3.4 + (i * 5 % 7) * .5], .07, [.3, .22, .15], .04); for (let i = 0; i < 9; i++) put(g, 'crops_wheatStageB', -9.3 + (i % 3) * .75, 3 + Math.floor(i / 3) * 1.5, 2.6, i, .1); for (let i = 0; i < 6; i++) b.beam('bark', [-6.3 + (i % 2) * 1.2, .1, 3 + Math.floor(i / 2) * 1.5], [-6.1 + (i % 2) * 1.2 + (i % 3) * .1, .7, 3.1 + Math.floor(i / 2) * 1.5], .06, [.95, .8, .55]);
+      // a robbed cart: one wheel off, the goods gone, the hen left in charge
+      b.at(6.6, 0, 3.8, -.5, b => { b.at(0, .72, 0, 0, b => { b.box('plank', 0, 0, 0, 3.4, .16, 1.9, S.pale); for (const z of [-.95, .95]) b.box('plank', 0, .16, z, 3.4, .55, .1, S.oak); b.box('plank', -1.7, .16, 0, .1, .55, 1.9, S.oak); b.beam('bark', [1.6, .05, -.5], [4, -.2, -.5], .12, S.oak); b.beam('bark', [1.6, .05, .5], [4, -.2, .5], .12, S.oak); }, 1, 0, -.18); b.at(-.9, .85, 1.12, 0, b => wheelSpokes(b, .85, 'plank', S.oak)); b.at(-.9, .85, -1.12, 0, b => wheelSpokes(b, .85, 'plank', S.oak)); b.at(1.6, .16, 2.5, .4, b => wheelSpokes(b, .85, 'plank', S.oak), 1, -Math.PI / 2); });
+      put(g, 'chest', 3.8, 5.6, 3, .8); put(g, 'barrel', 9, 1.2, 3.2, 1); const h = hen(g, 6.2, 3.8, 1); h.position.y = 1.05;
+      const wolf = pet(g, 'dog', -3, 6.6, 1.1, .62, 'Walk'); wolf.traverse(o => { if (o.isMesh) o.material = mat('flat', {vc: false, tint: [.42, .43, .47]}); }); moving.push(t => { const a = Math.sin(t * .22), d = Math.cos(t * .22); wolf.position.set(-.4 + a * 3, 0, 7.4); wolf.rotation.y = d > 0 ? 1.57 : -1.57; });
+      folk(g, {outfit: 'merchant_coat', beard: 'beard_viking', face: 'face_01', anim: 'Idle_Talking_Loop'}, 2.5, 2.6, -.5); folk(g, {outfit: 'peasant_dress', female: true, hair: 'hair_long', face: 'face_25', anim: 'Idle_Talking_Loop'}, -2.7, 2.4, .7); shadow(g.position.x, g.position.z + 1, 3, 3, .3);
+    },
+    relics(g, b) {
+      b.at(0, 0, -1.6, 0, b => stringHouse(b, 9.4, 5.6, 4.6, 2.2, true));
+      // the sword and its whole life story, hung up to dry
+      for (const x of [-2.5, 2.5]) b.box('plank', x, -.4, -2.6, .22, 6.4, .22, S.oak); b.rod('plank', [-2.9, 5.8, -2.6], [2.9, 5.8, -2.6], .13, .13, S.oak); b.rod('plank', [-2.2, .85, -2.5], [2.2, .85, -2.5], .13, .13, S.oak);
+      picture(g, 0, 3.32, -2.46, 4.1, 4.9, 124, 148, (p, q) => { p('#e9d8ae', 0, 0, 124, 148); for (let i = 0; i < 90; i++) p(i % 2 ? '#dcc895' : '#f1e4c2', (i * 37) % 122, (i * 53) % 146, 3, 1); p('#8a5a34', 4, 4, 116, 1); p('#8a5a34', 4, 143, 116, 1); p('#8a5a34', 4, 4, 1, 140); p('#8a5a34', 119, 4, 1, 140);
+        words(q, 'OLD REGRET', 62, 25, 17, '#8c2219', 'serif'); p('#b98a3e', 14, 32, 96, 2); ['Made by Odo', 'Wolves: 41', 'Doors: 2', 'Hens: 1'].forEach((t, i) => words(q, t, 62, 52 + i * 19, 17, i === 3 ? '#8c2219' : '#3a2018', 'serif')); p('#8c2219', 98, 126, 15, 13); p('#c0392b', 101, 128, 8, 7); });
+      b.cyl('cobble', 0, -.3, .9, 1.4, 1.1, 1, 9, S.stone); b.blob('rock', 0, .9, .9, .85, .5, .7, [1, 1, 1], {flat: true, n: 7, rough: .2}); b.at(0, .9, .9, .2, b => sword(b, 1.5), 1, 0, .05);
+      b.at(-6.4, 0, 1.6, .7, b => { for (const x of [-1.3, 1.3]) b.box('plank', x, 0, 0, .18, 1.9, .18, S.oak); for (const y of [.5, 1.6]) b.box('plank', 0, y, 0, 2.9, .14, .3, S.pale); b.at(-.8, .1, .28, 0, b => sword(b, 1.5, [1.1, 1.05, 1]), 1, -.1); b.beam('bark', [0, .1, .3], [0, 2.3, .1], .1, S.pale); b.box('metal', .2, 1.8, .14, .62, .5, .08, [1.4, 1.4, 1.5]); b.beam('bark', [.85, .1, .3], [.85, 2.2, .1], .1, S.oak); b.blob('metal', .85, 2.2, .1, .24, .26, .24, [1, 1, 1.1], {n: 7, rough: .2}); });
+      put(g, 'workbench-anvil', 5, 1.6, 4, -.5); put(g, 'campfire-pit', 7, -2.4, 3); flame(g, 7, .25, -2.4, .7, 11); put(g, 'barrel', 7.2, 3, 3);
+      folk(g, {outfit: 'blacksmith_apron', beard: 'beard_viking', face: 'face_13', anim: 'Idle_Talking_Loop'}, 3, 2.4, -.7); folk(g, {outfit: 'iron_mail', hair: 'hair_short', face: 'face_30'}, -2.6, 2.8, 2.6); folk(g, {outfit: 'peasant_tunic', female: true, hair: 'hair_long', face: 'face_40', anim: 'Idle_Talking_Loop'}, -4, 3.6, 2.2);
+    },
+    memories(g, b) {
+      b.at(0, 0, -3.4, 0, b => stringHouse(b, 10, 4, 4.4, 1.8));
+      for (const x of [-3.9, 3.9]) b.box('plank', x, -.4, -1.2, .26, 4.7, .26, S.oak); for (let i = 0; i < 6; i++) b.box('plank', 0, .95 + i * .5, -1.25, 8, .47, .12, i % 2 ? S.pale : [1, .92, .8]); b.gable('thatch', 0, 4.1, -1.2, 8.8, .7, 1.5);
+      const paper = (x, y, w, h, tilt, draw) => { const m = picture(g, x, y, -1.16, w, h, Math.round(w * 40), Math.round(h * 40), (p, q) => { const W = Math.round(w * 40), H = Math.round(h * 40); p('#eadbb2', 0, 0, W, H); for (let i = 0; i < 30; i++) p('#dccb9a', (i * 31) % W, (i * 47) % H, 3, 1); draw(p, q, W, H); p('#7a1f1a', W / 2 - 1, 2, 3, 3); }); m.rotation.z = tilt; };
+      paper(0, 2.45, 2.1, 2.7, .03, (p, q, W) => { words(q, 'WANTED', W / 2, 16, 15, '#8c2219', 'serif'); p('#a9b7a0', 14, 22, 56, 54); p('#2d3a2c', 20, 34, 34, 42); p('#3b4b38', 24, 27, 26, 22); p('#d9a782', 29, 34, 17, 15); p('#241c1c', 32, 39, 4, 3); p('#241c1c', 40, 39, 4, 3); p('#7a3c30', 34, 45, 8, 1); p('#f4eede', 47, 52, 17, 15); p('#f4eede', 57, 42, 8, 12); p('#d23a2e', 58, 38, 5, 4); p('#f0a030', 65, 46, 4, 3); p('#221', 60, 45, 2, 2); words(q, 'HEN THIEF', W / 2, 96, 15, '#3a2018', 'serif'); });
+      paper(-2.7, 2.7, 1.5, 1.7, -.06, (p, q, W) => { words(q, 'OWES', W / 2, 19, 17, '#3a2018', 'serif'); words(q, '4', W / 2, 44, 27, '#8c2219', 'serif'); words(q, 'STILL', W / 2, 62, 15, '#3a2018', 'serif'); });
+      paper(2.7, 2.6, 1.6, 1.9, .05, (p, q, W) => { words(q, 'HERO', W / 2, 18, 17, '#3f6a34', 'serif'); p('#c9d6b0', 14, 22, 36, 32); p('#5a86a8', 24, 38, 18, 16); p('#e0b491', 27, 27, 12, 11); p('#e6c34a', 25, 24, 16, 4); words(q, '(ROOF)', W / 2, 70, 14, '#3a2018', 'serif'); });
+      // the whole village, and the reason
+      const th = folk(g, {outfit: 'ranger_green', hood: [.24, .3, .2], face: 'face_30'}, 1.4, 4.4, .5); const loot = hen(g, 0, 0, .95); loot.scale.setScalar(.55); moving.push(() => { th.updateWorldMatrix(true, false); reach(th, 'l', th, .12, 1.06, .42); reach(th, 'r', th, -.12, 1.06, .42); loot.position.set(1.4 + Math.sin(.5) * .5, 1.02, 4.4 + Math.cos(.5) * .5); loot.rotation.set(0, 1.9, 0); });
+      [[{outfit: 'peasant_dress', female: true, hair: 'hair_long', face: 'face_25', anim: 'Idle_Talking_Loop'}, -2.6, 3.2], [{outfit: 'monk_habit', face: 'face_04'}, -4.1, 1.7], [{outfit: 'blacksmith_apron', beard: 'beard_viking', face: 'face_01', anim: 'Idle_Talking_Loop'}, 4.9, 2.2], [{outfit: 'guard_tabard', hair: 'hair_short', face: 'face_40'}, 6, 3.9]].forEach(([o, x, z]) => folk(g, o, x, z, Math.atan2(1.4 - x, 4.4 - z)));
+      hen(g, -6.4, 4.6, 1); hen(g, -5.6, 5.6, 1, false, [.75, .5, .32]);
+    },
+    together(g, b) {
+      // a saw for two, going well
+      for (const x of [-1.7, 1.7]) for (const s of [-1, 1]) b.beam('plank', [x, 0, s * .7], [x, 1.35, s * -.35], .16, S.oak); b.rod('bark', [-3.1, 1.25, 0], [3.1, 1.25, 0], .48, .44, [1.1, 1, .9], 10); for (const s of [-1, 1]) b.rod('flat', [s * 3.08, 1.25, 0], [s * 3.13, 1.25, 0], .4, .38, [.86, .68, .42], 10); b.cyl('flat', 0, 0, 0, .9, .1, .3, 9, [.9, .74, .46]);
+      const saw = new T.Group(), k = new Batch(); k.box('metal', 0, 0, 0, .05, .3, 3.2, [1.5, 1.5, 1.6]); for (let i = 0; i < 15; i++) k.tri('metal', [[0, 0, -1.5 + i * .2], [0, 0, -1.3 + i * .2], [0, -.12, -1.4 + i * .2]], [1.3, 1.3, 1.4]); for (const s of [-1, 1]) k.box('plank', 0, -.08, s * 1.65, .12, .6, .12, S.pale); k.build(saw, {double: true}); g.add(saw);
+      const A = folk(g, {outfit: 'peasant_tunic', hair: 'hair_short', face: 'face_13'}, .1, 2.5, Math.PI), B = folk(g, {outfit: 'blacksmith_apron', female: true, hair: 'hair_long', face: 'face_25'}, .1, -2.5, 0);
+      moving.push(t => { const z = Math.sin(t * 2.6) * .42; saw.position.set(0, 1.5, z); for (const [p, s] of [[A, 1], [B, -1]]) { p.position.z = s * 2.5 + z * .3; reach(p, 'l', saw, 0, .3, s * 1.65); reach(p, 'r', saw, 0, .08, s * 1.65); } });
+      stakes(g, b, [[-4.4, -4], [4.4, -4], [4.4, 4], [-4.4, 4]]);
+      // and a friend being taken home, round and round
+      const m = new T.Group(), q = new Batch(); for (const x of [-.42, .42]) q.rod('plank', [x, .98, -2.1], [x, .98, 2.1], .06, .06, S.oak, 6); q.quad('cloth', [-.42, .98, 1.3], [.42, .98, 1.3], [.42, .98, -1.3], [-.42, .98, -1.3], S.cream); q.box('cloth', 0, .99, -.95, .6, .14, .4, S.white); q.box('cloth', 0, 1.02, .35, .78, .3, 1.5, S.red); q.build(m, {double: true}); g.add(m);
+      const hurt = folk(m, {outfit: 'peasant_tunic', hair: 'hair_short', face: 'face_40'}, 0, 1.05, 0, 1.04); hurt.rotation.x = -Math.PI / 2; const F = folk(m, {outfit: 'guard_tabard', hair: 'hair_short', face: 'face_04', anim: 'Walk_Loop'}, 0, 1.95), R2 = folk(m, {outfit: 'ranger_green', female: true, hair: 'hair_long', face: 'face_25', anim: 'Walk_Loop'}, 0, -1.95);
+      moving.push(t => { const a = t * .17; m.position.set(Math.cos(a) * 8, 0, Math.sin(a) * 8); m.rotation.y = -a; for (const [p, z] of [[F, 1.95], [R2, -1.95]]) { reach(p, 'l', m, .42, .98, z); reach(p, 'r', m, -.42, .98, z); } });
+      put(g, 'log_stackLarge', -2.8, -2.6, 2.8, .2); put(g, 'chest', 3.2, 2.7, 2.8, -.5);
+    },
     // ---------------- ideas: everything below is drawn see-through
     magic(g, b, G) {
       b.cyl('stone', 0, -1, 0, 5, 4, 12, 10, S.stone); b.at(.5, 11, 0, 0, b => { b.cyl('stone', 0, 0, 0, 3.8, 3.4, 9, 10, S.stone); b.cyl('stone', 0, 9, 0, 3.4, 5, 1.6, 10, S.pale); b.cyl('plaster', 0, 10.6, 0, 5, 4.6, 4, 10, S.white); b.cyl('slate', 0, 14.6, 0, 6, .1, 9, 10, [1, 1, 1], {base: true}); for (let i = 0; i < 5; i++) { const a = i / 5 * TAU + .3; b.at(Math.sin(a) * 4.8, 11.4, Math.cos(a) * 4.8, a, b => windowAt(b, 0, 0, 0, 1, 1.8)); } }, 1, 0, -.07); b.at(-3.6, 9, 1, .4, b => { b.cyl('stone', 0, 0, 0, .4, 1.9, 2.4, 8, S.stone); b.cyl('plaster', 0, 2.4, 0, 1.9, 1.8, 3.4, 8, S.white); b.cyl('slate', 0, 5.8, 0, 2.5, .05, 4, 8, [1, 1, 1], {base: true}); windowAt(b, 0, 3.2, 1.86, .7, 1.4); }); door(b, 0, 0, 4.7, 1.6, 2.8);
@@ -298,6 +379,43 @@ window.Valley = (() => {
     incident(g, b, G) {
       const up = new T.Group(), k = new Batch(true); k.at(0, 0, 0, 0, b => house(b, 6, 4.6, 3.2, {roof: 'thatch', chim: false})); k.blob('ground', 0, -1.6, 0, 3.6, 1.6, 3, [.5, .4, .3], {n: 9, rough: .2}); k.build(up); g.add(up); moving.push(t => { up.position.y = 8 + Math.sin(t * .5) * .8; up.rotation.set(.18 + Math.sin(t * .37) * .1, t * .12, Math.PI + .2 + Math.sin(t * .3) * .12); });
       for (let i = 0; i < 9; i++) { const o = i % 3 === 0 ? hen(g, 0, 0, 1.6, true) : put(g, ['barrel', 'chest', 'bucket', 'box'][i % 4], 0, 0, 3, 0, 0, true); const r = 5.4 + (i % 3) * 1.5, y = 2 + i * 1.15; moving.push(t => { const a = t * (.3 + i * .02) + i * 2.1; o.position.set(Math.cos(a) * r, y + Math.sin(t + i) * .5, Math.sin(a) * r); if (i % 3) o.rotation.set(t * .4 + i, t * .3, i); }); } folk(g, {ghost: 1, outfit: 'noble_robe', beard: 'beard_viking', face: 'face_01', hood: [.3, .36, .7], anim: 'Idle_Talking_Loop'}, 1.4, 3, .3); b.cyl('cobble', 0, -.3, 0, 3.4, 3.2, .5, 12, S.stone);
+    },
+    underworld(g, b) {
+      // a gaol wall with a hole in it, bed sheets, and somebody leaving
+      b.at(0, 0, -5.4, 0, b => { b.box('stone', -4.6, -.6, 0, 6.8, 9, 1.6, S.stone); b.box('stone', 4.9, -.6, 0, 6.2, 9, 1.6, S.stone); b.box('stone', .3, -.6, 0, 3, 5.2, 1.6, S.stone); b.box('stone', .3, 7.2, 0, 3, 1.2, 1.6, S.stone); b.box('flat', .3, 4.6, -.7, 3, 2.6, .1, [.08, .06, .1]); merlons(b, -7.6, 0, 7.6, 0, 8.4); for (const x of [-5, 5.4]) { b.box('flat', x, 4.4, .78, 1.5, 1.6, .12, [.08, .06, .1]); for (let i = 0; i < 4; i++) b.cyl('metal', x - .55 + i * .37, 4.4, .9, .06, .06, 1.6, 5, S.dark); } for (let i = 0; i < 5; i++) b.blob('rock', -1.4 + i * .85, .2, 1.8 + (i % 2) * .5, .4, .32, .36, [1, 1, 1], {flat: true, n: 6, rough: .25});
+        let p = [.6, 4.7, .9]; for (let i = 1; i < 7; i++) { const n = [.6 + Math.sin(i * 1.3) * .1, 4.7 - i * .62, 1 + i * .03]; b.beam('cloth', p, n, .2, i % 2 ? S.white : S.cream); b.blob('cloth', n[0], n[1], n[2], .17, .15, .17, S.white, {n: 6, rough: .1}); p = n; } });
+      const es = folk(g, {ghost: 1, outfit: 'peasant_tunic', hair: 'hair_short', face: 'face_13'}, .6, -3.95, Math.PI, 1.4); moving.push(t => { es.position.y = 2.3 + Math.sin(t * .5) * .5; reach(es, 'l', g, .55, es.position.y + 2.4, -4.4); reach(es, 'r', g, .65, es.position.y + 2, -4.4); });
+      // the ring
+      b.cyl('plank', 0, -.2, 2.4, 4.7, 4.5, .8, 12, S.pale, {base: true}); b.cyl('cloth', 0, .6, 2.4, 4, 4, .05, 12, [.86, .74, .55]); for (let i = 0; i < 8; i++) { const a = i / 8 * TAU + .39, e = a + TAU / 8, P = (a, y) => [Math.cos(a) * 4.2, y, 2.4 + Math.sin(a) * 4.2]; b.beam('bark', P(a, .5), P(a, 2.1), .2, S.oak); for (const y of [1.25, 1.9]) b.beam('cloth', P(a, y), P(e, y), .09, S.red); }
+      const one = folk(g, {ghost: 1, outfit: 'blacksmith_apron', beard: 'beard_viking', face: 'face_01', anim: 'Sword_Attack'}, -1, 2.4, 1.57, .65), two = folk(g, {ghost: 1, outfit: 'iron_mail', hair: 'hair_short', face: 'face_30', anim: 'Sword_Attack'}, 1, 2.4, -1.57, .65); moving.push(t => { const a = t * .35; one.position.x = Math.cos(a) * -1; one.position.z = 2.4 + Math.sin(a) * 1; two.position.x = Math.cos(a); two.position.z = 2.4 - Math.sin(a); one.rotation.y = 1.57 + a; two.rotation.y = -1.57 + a; });
+      folk(g, {ghost: 1, outfit: 'noble_robe', hood: [.2, .16, .2], face: 'face_04', anim: 'Dance_Loop'}, -6, 3.4, 1.7); folk(g, {ghost: 1, outfit: 'merchant_coat', face: 'face_40', hair: 'hair_short', anim: 'Dance_Loop'}, 6, 3.2, -1.8); folk(g, {ghost: 1, outfit: 'guard_tabard', face: 'face_30', hair: 'hair_short'}, -6.6, -1.8, .6);
+      const bk = hen(g, 5.6, 5.6, 1.6, true); bk.position.y = 1.5; put(g, 'barrel', 5.6, 5.6, 3.6, 0, 0, true); for (const x of [-2.6, 3.2]) { b.beam('metal', [x, 4.6, -4.7], [x, 4.6, -3.7], .12, S.dark); b.box('ember*1.6', x, 3.6, -3.8, .5, .8, .5, [1, .75, .4], 1); b.box('metal', x, 4.4, -3.8, .7, .14, .7, S.dark); } fires.push({at: [g, 0, 4, -2], reach: 12});
+    },
+    wounds(g, b) {
+      // the bonesetter's shop sign: a leg, larger than strictly needed
+      const L = new T.Group(), k = new Batch(true), sk = [1.05, .84, .68], w = [1.12, 1.1, 1.02], wood = S.pale; k.rod('flat', [0, 5.6, 0], [0, 9.8, -.6], 1.1, 1.55, sk, 10); k.blob('flat', 0, 5.5, .15, 1.15, 1.05, 1.15, sk, {n: 9, rough: .04}); k.rod('flat', [0, 1.1, 0], [0, 5.5, .1], .72, 1.1, sk, 10); k.blob('flat', 0, .75, .3, .82, .8, 1, sk, {n: 9, rough: .04}); k.blob('flat', 0, .5, 1.6, .85, .52, 1.25, sk, {n: 9, rough: .04}); for (let i = 0; i < 5; i++) k.blob('flat', -.62 + i * .31, .42, 2.65 - Math.abs(i - 1) * .1, .2 - i * .015, .24, .34, i === 1 ? [1.2, .45, .4] : sk, {n: 6, rough: .04});
+      for (let i = 0; i < 9; i++) k.at(0, 1.9 + i * .34, .04, i, b => b.cyl('cloth', 0, 0, 0, .95 + i * .045, .97 + i * .045, .27, 10, i % 3 === 1 ? [.98, .92, .82] : w, {base: true}), 1, .1 * (i % 2 ? 1 : -1)); for (const x of [-1.32, 1.32]) { k.box('plank', x, .9, .1, .2, 5.2, .7, wood); } for (const y of [1.5, 5.3]) k.cyl('cloth', 0, y, .08, 1.45, 1.45, .32, 10, S.red, {open: true}); k.cyl('cloth', 0, 9.6, -.62, 1.7, 1.75, .7, 10, S.blue); k.build(L, {double: true}); L.position.set(-5.2, .5, -1.4); L.rotation.y = 1.15; g.add(L); moving.push(t => { L.rotation.z = Math.sin(t * .8) * .02; });
+      b.cyl('cobble', -4.6, -.4, -1.4, 3.2, 3, .8, 11, S.stone);
+      // the tent, a queue, and a man who says he is fine
+      b.at(3.8, 0, -3, -.15, b => { for (const s of [-1, 1]) { b.quad('cloth', s > 0 ? [0, 5.2, -3] : [-3.6, 0, -3], s > 0 ? [3.6, 0, -3] : [0, 5.2, -3], s > 0 ? [3.6, 0, 2.4] : [0, 5.2, 2.4], s > 0 ? [0, 5.2, 2.4] : [-3.6, 0, 2.4], S.cream); b.quad('cloth', s > 0 ? [3.6, 0, -3] : [0, 5.2, -3], s > 0 ? [0, 5.2, -3] : [-3.6, 0, -3], s > 0 ? [0, 5.2, 2.4] : [-3.6, 0, 2.4], s > 0 ? [3.6, 0, 2.4] : [0, 5.2, 2.4], S.cream); } b.box('plank', 0, 0, 2.4, .2, 5.7, .2, S.oak); b.box('plank', 0, 0, -3, .2, 5.7, .2, S.oak); b.tri('cloth', [[-3.6, 0, -2.9], [3.6, 0, -2.9], [0, 5.2, -2.9]], [.7, .64, .52]); b.box('cloth', 0, 3.6, 2.5, 1.3, 1.3, .06, S.white); b.box('cloth', 0, 3.75, 2.55, .3, 1, .06, S.red); b.box('cloth', 0, 4.1, 2.55, 1, .3, .06, S.red); });
+      b.box('plank', 2, .55, 1.6, 1.2, .16, 2.7, S.oak); for (const z of [.4, 2.8]) b.box('plank', 2, 0, z, 1.1, .56, .16, S.oak); b.box('cloth', 2, .7, 1.6, 1.1, .16, 2.6, S.white); const p = folk(g, {ghost: 1, outfit: 'peasant_tunic', beard: 'beard_viking', face: 'face_01'}, 2, 2.75, 0, .98); p.rotation.x = -Math.PI / 2; b.box('cloth', 2, .95, 2.1, .4, .34, .8, S.white);
+      folk(g, {ghost: 1, outfit: 'monk_habit', face: 'face_04', anim: 'Idle_Talking_Loop'}, 3.5, 1.5, -1.5); const lame = folk(g, {ghost: 1, outfit: 'guard_tabard', hair: 'hair_short', face: 'face_30'}, 6, 3.4, -.7); b.at(6, 0, 3.4, -.7, b => { for (const s of [-1, 1]) { b.beam('plank', [s * .62, 0, .25], [s * .44, 1.55, 0], .09, S.pale); b.box('cloth', s * .44, 1.5, 0, .34, .1, .14, S.red); b.box('plank', s * .53, .95, .1, .3, .07, .07, S.pale); } b.cyl('cloth', .17, .1, 0, .2, .22, .8, 8, S.white); }); moving.push(() => { reach(lame, 'l', lame, .45, .84, .1); reach(lame, 'r', lame, -.45, .84, .1); });
+      const h = hen(g, -1.2, 4.6, 1.5, true); const q = new Batch(true); q.cyl('cloth', 0, .78, .3, .14, .13, .14, 7, S.white); q.build(h);
+    },
+    painter(g, b) {
+      // the easel
+      const w = 9, y0 = 4.2; for (const s of [-1, 1]) b.beam('plank', [s * 5.2, -.3, -.4], [s * 1, 14, -2.6], .5, S.oak); b.beam('plank', [0, -.3, -6.4], [0, 13.6, -2.8], .5, S.oak); b.box('plank', 0, 3.5, .7, 10.6, .5, 1.3, S.pale); b.box('plank', 0, 8, -.75, 5.4, .4, .4, S.oak);
+      picture(g, 0, y0 + 3.2, .22, w, 6.4, 144, 102, (p, q) => { const sky = ['#241a3c', '#3a2348', '#5e2c4a', '#8c3a44', '#b9573f', '#d98850']; for (let y = 0; y < 66; y++) for (let x = 0; x < 144; x += 2) { const f = y / 66 * 5.4 + ((x / 2 + y) % 2) * .4; p(sky[Math.min(5, f | 0)], x, y, 2, 1); }
+        for (let y = -15; y <= 15; y++) { const n = Math.round(Math.sqrt(230 - y * y)); p('#d8402e', 104 - n, 24 + y, n * 2, 1); } p('#b02c26', 98, 16, 8, 6); p('#b02c26', 108, 26, 6, 5); p('#ef7050', 94, 20, 3, 8);
+        ['#40304e', '#33324a', '#273a38'].forEach((col, j) => { for (let x = 0; x < 144; x++) { const y = 54 + j * 11 + Math.round(Math.sin(x * .07 + j * 2) * 5 + Math.sin(x * .19 + j) * 2); p(col, x, y, 1, 102 - y); } });
+        p('#1c1826', 26, 38, 30, 26); for (const x of [22, 52]) { p('#1c1826', x, 28, 9, 36); for (let i = 0; i < 3; i++) p('#1c1826', x + i * 3.5, 25, 2, 3); } for (let i = 0; i < 5; i++) p('#1c1826', 32 + i * 4.4, 35, 2, 3); p('#f2b84a', 38, 46, 3, 5); p('#f2b84a', 45, 46, 3, 5); p('#f2b84a', 25, 36, 2, 4); p('#5a3a4e', 64, 82, 66, 7); p('#d8402e', 90, 84, 26, 2); p('#101018', 72, 74, 4, 10); p('#e0b491', 72, 70, 4, 4); p('#101018', 76, 76, 12, 1); p('#c9c0b0', 88, 76, 1, 9); p('#101018', 82, 75, 4, 10); p('#e0b491', 82, 71, 4, 4); }, true);
+      for (const s of [-1, 1]) b.box('plank', s * (w / 2 + .15), y0 - .2, .15, .36, 6.8, .3, S.gold); b.box('plank', 0, y0 + 6.4, .15, w + .66, .36, .3, S.gold); b.box('plank', 0, y0 - .3, .15, w + .66, .36, .3, S.gold);
+      // the moon it is a painting of
+      const mo = new T.Group(), k = new Batch(true); k.blob('rock*1.6', 0, 0, 0, 2, 2, 2, [1.5, .42, .3], {n: 12, rough: .05}); for (const [x, y] of [[-.7, .6], [.6, -.3], [.1, 1]]) k.blob('rock', x, y, 1.7, .4, .4, .16, [.9, .26, .22], {n: 7}); k.build(mo); g.add(mo); moving.push(t => { mo.position.set(7.4, 14.6 + Math.sin(t * .5) * .4, -3); mo.rotation.y = Math.sin(t * .2) * .3; });
+      const pa = folk(g, {ghost: 1, outfit: 'noble_robe', beard: 'beard_viking', face: 'face_13', hood: [.62, .2, .18]}, -2.4, 4.4, Math.PI - .3); const br = new Batch(true), bm = new T.Group(); br.rod('plank', [0, 0, 0], [0, 0, 1], .05, .05, S.pale); br.blob('cloth', 0, 0, 1.08, .09, .09, .2, [1.3, .3, .25], {n: 6}); br.build(bm); g.add(bm); moving.push(t => { const x = -2.9 + Math.sin(t * 1.6) * .3, y = 2 + Math.sin(t * 2.3) * .3; reach(pa, 'r', g, x, y, 3.5); bm.position.set(x, y, 3.7); bm.rotation.y = Math.PI; });
+      // the sitters
+      b.cyl('stone', 4, -.2, 5, 1, .85, 1.5, 9, S.pale); const h = hen(g, 4, 5, 2, true); h.position.y = 1.3; folk(g, {ghost: 1, outfit: 'iron_mail', hair: 'hair_short', face: 'face_30', anim: 'Dance_Loop'}, 6.4, 4.2, -.9); folk(g, {ghost: 1, outfit: 'peasant_dress', female: true, hair: 'hair_long', face: 'face_25', anim: 'Idle_Talking_Loop'}, 1.8, 6, -.2);
+      put(g, 'bucket', -4.2, 5, 3, 0, 0, true); put(g, 'bucket', -4.9, 4, 3, 1, 0, true); b.cyl('flat', -4.2, .5, 5, .34, .34, .1, 8, [1.2, .3, .25]);
     },
     spare(g, b) { b.box('plank', 0, 0, 0, .3, 3.4, .3, S.oak); b.box('plank', .3, 2.2, .2, 3, .9, .14, S.pale); }
   };
@@ -400,10 +518,10 @@ window.Valley = (() => {
   async function init(cv, areas, h) {
     canvas = cv; hooks = h; R = new T.WebGLRenderer({canvas, antialias: false, powerPreference: 'low-power'}); R.outputColorSpace = T.LinearSRGBColorSpace; R.toneMapping = T.NoToneMapping; R.setPixelRatio(1);
     await Psx.loadModels(); scene = new T.Scene(); cam = new T.PerspectiveCamera(36, 1, 2, 620);
-    let sp = 0; places = areas.map(a => { const p = PLACES[a.id] || [...SPARE[sp++ % SPARE.length], 6, 7, 34, 20]; return {id: a.id, area: a, x: p[0], z: p[1], r: p[2], top: p[3], dist: p[4], yaw: p[5] * Math.PI / 180}; });
+    let sp = 0; places = areas.map(a => { const p = PLACES[a.id] || [...SPARE[sp++ % SPARE.length], 6, 7, 34, 20]; return {id: a.id, area: a, x: p[0], z: p[1], r: p[2], top: p[3], dist: p[4], yaw: p[5] * Math.PI / 180, turn: (p[6] || 0) * Math.PI / 180}; });
     pads.length = 0; for (const p of places) p.g = Object.assign(new T.Group(), {name: p.id});
     // land needs the shadows and trees need the land, so: heights, landmarks, trees, then paint
-    for (const p of places) { p.g.position.set(p.x, 0, p.z); }
+    for (const p of places) { p.g.position.set(p.x, 0, p.z); p.g.rotation.y = p.turn; }
     const built = []; for (const p of places) { const idea = p.area.status === 'idea', b = new Batch(idea); (BUILD[p.id] || BUILD.spare)(p.g, b, idea); built.push([p, b]); }
     makeLand({add() {}}, places); const plant = makeTrees(scene, places); pads.length = 0; makeLand(scene, places); plant(); makeWater(scene);
     for (const [p, b] of built) { p.y = H(p.x, p.z); p.g.position.y = p.y; b.build(p.g); scene.add(p.g); const f = new Batch(p.area.status === 'idea'); void f; }

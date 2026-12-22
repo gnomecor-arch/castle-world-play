@@ -27,14 +27,16 @@ window.ROADMAP = {
       ['done', 'A council, five quarrelling factions, spies, fevers and festivals'],
       ['done', 'Watch duty, walls and raids with real losses'],
       ['done', 'Marry, raise an heir and hand the town on'],
-      ['done', 'Vote on town laws at the council']]},
+      ['done', 'Vote on town laws at the council'],
+      ['idea', 'A family crypt, a written family history and heirlooms to hand down']]},
     {id: 'ember', name: 'The Last Ember', status: 'done', hook: 'Good ale, loud pipes and a man called Fingal who sells nothing illegal.', items: [
       ['done', 'Trading, caravans and prices that change with the valley'],
       ['done', 'A night market and ten feasts through the year'],
       ['done', 'Farming, fishing and running your own business'],
       ['done', 'Murmuring taverns, dripping caves and people who talk out loud, some of them sensibly'],
       ['done', 'A tavern you can walk into, sit down in and regret'],
-      ['done', 'Brewing and pipe leaf, with licences, gate searches and hangovers']]},
+      ['done', 'Brewing and pipe leaf, with licences, gate searches and hangovers'],
+      ['idea', 'More to own: inns, stables and your own company of hired swords']]},
     {id: 'mason', name: "The Builder's Plot", status: 'done', hook: 'From four sticks to four floors.', items: [
       ['done', 'Building in twig, timber, stone and iron'],
       ['done', 'Digging and raising the ground'],
@@ -79,6 +81,24 @@ window.ROADMAP = {
       ['plan', 'A simple world editor'],
       ['plan', 'Breeding and raising animals from young'],
       ['plan', 'Music out in the world']]},
+    {id: 'trouble', name: 'Trouble in the Valley', status: 'plan', hook: 'The wolves ate the sheep. Now a pie costs more than a sword.', items: [
+      ['plan', 'Droughts, wolf packs, mine collapses and robbed caravans that change what things cost'],
+      ['plan', 'Every village has its own fortunes. Help one and it grows. Ignore it and it rots'],
+      ['plan', 'Shop shelves that show what is really in stock'],
+      ['plan', 'Fix the trouble, make money from it, or walk away whistling']]},
+    {id: 'relics', name: 'Things with a Past', status: 'plan', hook: 'Every sword has a story. Some should not be repeated at dinner.', items: [
+      ['plan', 'Name your own gear and engrave it'],
+      ['plan', 'Good things remember who made them, who carried them and what they did'],
+      ['plan', 'Use an ordinary axe for long enough and it becomes a famous one']]},
+    {id: 'memories', name: 'Long Memories', status: 'plan', hook: 'You stole one hen. One. Three weeks ago.', items: [
+      ['plan', 'People remember who helped them, who robbed them and who hurt their family'],
+      ['plan', 'Names you earn and then have to answer to: the Honest Merchant, the Escaped Convict, the Chicken Thief'],
+      ['plan', 'Friendships, debts and feuds that last']]},
+    {id: 'together', name: 'Better Together', status: 'plan', hook: 'Many hands make light work. Two hands make an argument.', items: [
+      ['plan', 'Side jobs that pay everyone who helped'],
+      ['plan', 'Pick up a hurt friend and carry them out'],
+      ['plan', 'A saw for two, and loads too heavy for one'],
+      ['plan', 'Shared keys for houses and chests']]},
     {id: 'magic', name: 'A Better Tower for Pell', status: 'idea', hook: 'Every spell is two words. Every spell leaves soot.', items: [
       ['idea', 'Four doing-words and four things make sixteen spells: Throw Ember, Hold Bell, Wake Root, Hide Dust'],
       ['idea', 'Magic covers you in soot. Too much and there is An Incident'],
@@ -114,6 +134,20 @@ window.ROADMAP = {
       ['idea', 'Odd days: low gravity, or everyone’s hat is a hen. Gone by dusk'],
       ['idea', 'Haunt your friends as a ghost until they revive you'],
       ['idea', 'Trial by idiot: a friend must defend you in court'],
-      ['idea', 'Village games: cheese rolling, jousting and a serious egg race']]}
+      ['idea', 'Village games: cheese rolling, jousting and a serious egg race']]},
+    {id: 'underworld', name: 'The Wrong Cellar', status: 'idea', hook: 'You took the second door on the left. Everyone is looking at you.', items: [
+      ['idea', 'A fighting ring under the tavern, with bets in game coin'],
+      ['idea', 'Break your friends out of gaol'],
+      ['idea', 'Jobs to steal one particular thing from one particular person'],
+      ['idea', 'Or take a guard’s wage and arrest the lot of them']]},
+    {id: 'wounds', name: 'Cuts and Breaks', status: 'idea', hook: 'It is only a scratch. The leg is over there.', items: [
+      ['idea', 'Limps, splints, and bandages that show where you were hit'],
+      ['idea', 'Scars to keep and lie about'],
+      ['idea', 'Healing as a proper trade'],
+      ['idea', 'A switch to turn all of it off']]},
+    {id: 'painter', name: 'The Painter’s Eye', status: 'idea', hook: 'Hold still. No, stiller. The hen is doing better than you.', items: [
+      ['idea', 'A photo mode for showing off'],
+      ['idea', 'A card of your character and their deeds, to share with friends'],
+      ['idea', 'Server owners can set off a Blood Moon while everyone is peacefully fishing']]}
   ]
 };
