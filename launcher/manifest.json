@@ -1,22 +1,21 @@
 {
  "app": "ash-and-bell",
- "number": 7,
- "version": "0.9.0",
- "label": "Update 09",
+ "number": 8,
+ "version": "0.9.1",
+ "label": "Update 09.1",
  "net": "9",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "Found a town, name it, and run it from the cross in the middle",
-  "Friends can rule a town with you: shared treasury, stores, council and land",
-  "Boundary stones: the 14 metres around one are yours. Everywhere else is still open to build on",
-  "More than one town in a world, each with its own people, laws and taxes",
-  "Fixed: friends can now see when you upgrade or repair a wall"
+  "Phones: the stick follows your thumb",
+  "Phones: messages are one small line, out of the middle of the screen",
+  "Phones: far less stuttering near towns and new land",
+  "Works with friends and servers still on Update 09"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.9.0/AshAndBell-0.9.0-Windows.zip",
-  "size": 370369489,
-  "sha256": "6253aaefe291ba7946c281aaab0825d5be18749717aeaa0be6e5f77b84ab9a0e"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.9.1/AshAndBell-0.9.1-Windows.zip",
+  "size": 370380484,
+  "sha256": "26db8fb3a35934b1b0677c9b4639a95a956ae69194f177f530d635e62feb8d36"
  },
  "files": [
   {
@@ -31,8 +30,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 290562628,
-   "sha256": "304da35474d633ed3388a57c68d3e1dc96ccb1b3f99cbf7fac21c87505a47708"
+   "size": 290573916,
+   "sha256": "a7fdca2812c7f9ff98ea672836551b06879a1e33cfd8ae300ce6f8f6a9704237"
   },
   {
    "path": "GODOT_LICENSE.txt",

@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-09-1",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Better on phones",
+      "text": "The stick follows your thumb, messages stay out of the middle of the screen, and walking up to a town no longer freezes the game. Works with servers already on Update 09.",
+      "url": "changelog.html#update-09-1"
+    },
+    {
       "id": "update-09",
       "date": "2026-12-22",
       "kind": "Update",
@@ -106,5 +114,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.9.0"
+  "latest": "0.9.1"
 }
