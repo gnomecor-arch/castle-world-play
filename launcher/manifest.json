@@ -1,19 +1,26 @@
 {
  "app": "ash-and-bell",
- "number": 1,
- "version": "0.7.0",
- "label": "Update 07",
- "net": "7",
+ "number": 2,
+ "version": "0.8.0",
+ "label": "Update 08",
+ "net": "8",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "The version the server runs today",
-  "Palace, taverns, better fighting and your own servers"
+  "Trees you cut down grow back after ten minutes",
+  "Workbench, furnace, anvil and campfire each have their own menu",
+  "Build a roasting spit out of sticks and turn the meat by hand",
+  "The inn: draw your own mug at the tap, and beds upstairs",
+  "The gaol holds you now. Pay, wait, or have a friend let you out",
+  "Dogs find their way round walls and through doors",
+  "13 new hairstyles and 8 new beards",
+  "A first fight you cannot lose",
+  "Everyone playing together needs Update 08"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.7.0/AshAndBell-0.7.0-Windows.zip",
-  "size": 330176997,
-  "sha256": "0a71e20ac56dff2b78e6ac33b739ee12fd0f8546b4060b7e31650096db921d73"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.8.0/AshAndBell-0.8.0-Windows.zip",
+  "size": 339641733,
+  "sha256": "a9deff3ab687fe72129248f30ad8b812aee5318cb39d6d7998bc34a19c21e9a2"
  },
  "files": [
   {
@@ -28,8 +35,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 249651324,
-   "sha256": "dc6cd318796d59380d594eb4550d05e1e2dfe7df0fe60af1655f01a80422e43b"
+   "size": 259164232,
+   "sha256": "58dc0cb07a9e1081233681e0267f043b981f71b0b13d698df24c5270b22751a6"
   },
   {
    "path": "GODOT_LICENSE.txt",
@@ -38,8 +45,8 @@
   },
   {
    "path": "README.txt",
-   "size": 4737,
-   "sha256": "bdb4d4830c4797152c845a6845873a0cea04b77355f768aa6f7dcd018041b97b"
+   "size": 7915,
+   "sha256": "bc4b02b0e5cca726db1ff31393901e73e4cfb61f1bb7050d2433c902c406827c"
   }
  ]
 }
