@@ -1,22 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 4,
- "version": "0.8.2",
- "label": "Update 08.2",
+ "number": 5,
+ "version": "0.8.3",
+ "label": "Update 08.3",
  "net": "8",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "Fish hang by the tail and flop about",
-  "Meat is held by the bone, bottles by the neck, pies and bowls on an open hand",
-  "Casks, logs, cloth and ingots take both hands",
-  "Your friends can see what you are carrying",
-  "Carved figures show in your hand"
+  "Controllers work on every page, with the buttons shown along the bottom",
+  "Hold LB or RB for a wheel of your whole belt",
+  "Pick letters with the stick for names, chat and searches",
+  "Smoother aim, shaking for hits and fish, and a controller settings page",
+  "Ladders climb with the stick, on phones too"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.8.2/AshAndBell-0.8.2-Windows.zip",
-  "size": 339900936,
-  "sha256": "b6d0ff87e9372d11cd21f9b219230058cb8c09dfb5833ce78b3975ee2a2b77c0"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.8.3/AshAndBell-0.8.3-Windows.zip",
+  "size": 339941331,
+  "sha256": "3e809a859923e856ae661199ac02bceed4bcc8d2807c123ad749190dc8b8b56e"
  },
  "files": [
   {
@@ -31,8 +31,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 259428024,
-   "sha256": "b50d3432de2de8e18242ceef21ccf60198298b9c6157e217a697bb40e4a93c3d"
+   "size": 259468696,
+   "sha256": "ddea83e6aabfd3f89134a0b88aca3d3202a04421f42af06ca1f1417472e00b02"
   },
   {
    "path": "GODOT_LICENSE.txt",

@@ -1,6 +1,9 @@
 {
   "version": 1,
   "items": [
+    {"id": "update-08-3", "date": "2026-12-22", "kind": "Update", "title": "Pick up a controller",
+     "text": "The whole game works from a controller now: every page, building, a belt wheel, and writing without a keyboard. You can feel hits and bites, and change any button. Ladders climb with the stick, on phones too.",
+     "url": "changelog.html#update-08-3"},
     {"id": "update-08-2", "date": "2026-12-22", "kind": "Update", "title": "Hold it properly",
      "text": "Fish hang by the tail and flop about. Meat is held by the bone, bottles by the neck, pies on an open palm, and casks and logs in both arms. Your friends can see what you are carrying, too.",
      "url": "changelog.html#update-08-2"},
