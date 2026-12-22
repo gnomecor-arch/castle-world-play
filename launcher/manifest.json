@@ -1,21 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 6,
- "version": "0.8.4",
- "label": "Update 08.4",
- "net": "8",
+ "number": 7,
+ "version": "0.9.0",
+ "label": "Update 09",
+ "net": "9",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "Everyone has their own voice now: over 250 new spoken lines, one voice per character",
-  "24 pieces of music while you play, with a slider in Settings",
-  "New sounds for the palace kitchen, the bell tower and finding somewhere new",
-  "The title screen says when it can see your controller, and what to do when Steam is hiding it"
+  "Found a town, name it, and run it from the cross in the middle",
+  "Friends can rule a town with you: shared treasury, stores, council and land",
+  "Boundary stones: the 14 metres around one are yours. Everywhere else is still open to build on",
+  "More than one town in a world, each with its own people, laws and taxes",
+  "Fixed: friends can now see when you upgrade or repair a wall"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.8.4/AshAndBell-0.8.4-Windows.zip",
-  "size": 369484843,
-  "sha256": "9640cbed6d1be22798427c375c60671bce7363de6a23661017c9604f004df943"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.9.0/AshAndBell-0.9.0-Windows.zip",
+  "size": 370369489,
+  "sha256": "6253aaefe291ba7946c281aaab0825d5be18749717aeaa0be6e5f77b84ab9a0e"
  },
  "files": [
   {
@@ -30,8 +31,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 289664452,
-   "sha256": "51f36fb583ce476209e2551ff84c967782aea8164e4637ca5ae236f797265a14"
+   "size": 290562628,
+   "sha256": "304da35474d633ed3388a57c68d3e1dc96ccb1b3f99cbf7fac21c87505a47708"
   },
   {
    "path": "GODOT_LICENSE.txt",
