@@ -1,0 +1,45 @@
+{
+ "app": "ash-and-bell",
+ "number": 1,
+ "version": "0.7.0",
+ "label": "Update 07",
+ "net": "7",
+ "exe": "AshAndBell.exe",
+ "published": "2026-12-22",
+ "notes": [
+  "The version the server runs today",
+  "Palace, taverns, better fighting and your own servers"
+ ],
+ "package": {
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.7.0/AshAndBell-0.7.0-Windows.zip",
+  "size": 330176997,
+  "sha256": "0a71e20ac56dff2b78e6ac33b739ee12fd0f8546b4060b7e31650096db921d73"
+ },
+ "files": [
+  {
+   "path": "Ash and Bell Server.cmd",
+   "size": 144,
+   "sha256": "401733fbbb3dcec41442ece6b324afa4e82d9034f05c0e5069dc70f0763bf424"
+  },
+  {
+   "path": "AshAndBell.exe",
+   "size": 180858888,
+   "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424"
+  },
+  {
+   "path": "AshAndBell.pck",
+   "size": 249651324,
+   "sha256": "dc6cd318796d59380d594eb4550d05e1e2dfe7df0fe60af1655f01a80422e43b"
+  },
+  {
+   "path": "GODOT_LICENSE.txt",
+   "size": 1243,
+   "sha256": "597a98154c154a73f5fffc6a49ebe5981d6805dff538d5207fc3e88b40509e7d"
+  },
+  {
+   "path": "README.txt",
+   "size": 4737,
+   "sha256": "bdb4d4830c4797152c845a6845873a0cea04b77355f768aa6f7dcd018041b97b"
+  }
+ ]
+}
