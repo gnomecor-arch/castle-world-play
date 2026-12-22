@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797969959|13071100';
+const CACHE_VERSION = '1797972903|14295243';
 /** @type {string} */
 const CACHE_PREFIX = 'Castle World-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
