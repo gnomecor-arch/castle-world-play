@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "items": [
+    {"id": "phone-build", "date": "2026-12-22", "kind": "Play in the browser", "title": "The phone version works now",
+     "text": "The browser version has new touch controls and pages, and runs about four times faster on our test. It is single-player.",
+     "url": "play/"},
+    {"id": "roadmap", "date": "2026-12-22", "kind": "Roadmap", "title": "Walk round what comes next",
+     "text": "The roadmap is a small castle valley. Finished things are solid, ideas are see-through, and there is a plain written list too.",
+     "url": "roadmap/"},
+    {"id": "update-07", "date": "2026-12-22", "kind": "Update", "title": "Update 07, and a new name",
+     "text": "Castle World is now Ash & Bell. A palace you can walk through, taverns, brewing, better fighting, and servers you run yourself.",
+     "url": "changelog.html#update-07"},
+    {"id": "update-05", "date": "2026-12-21", "kind": "Update", "title": "Update 05",
+     "text": "Town councils, watch duty and raids, five great houses, a six-layer mine, dams, and a very large flying machine.",
+     "url": "changelog.html#update-05"}
+  ]
+}
