@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ash &amp; Bell roadmap</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Walk round a small castle valley and see what is built, what is being built and what is only an idea for Ash &amp; Bell.">
+<meta name="theme-color" content="#1a1512">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'><path fill='%231a1512' d='M0 0h16v16H0z'/><path fill='%23ecbd6b' d='M2 4h2v2h2V4h4v2h2V4h2v10h-4v-4H6v4H2z'/></svg>">
+<link rel="preload" href="fonts/jacquard-24-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#list">Skip to the written list</a>
+<header>
+  <h1>Ash &amp; Bell</h1>
+  <p id="sub">Roadmap</p>
+</header>
+<nav class="views" aria-label="View">
+  <button id="toValley" type="button" aria-pressed="false">Valley</button>
+  <button id="toList" type="button" aria-pressed="true">Written list</button>
+  <a id="play" rel="noopener">Download the game</a>
+</nav>
+
+<main>
+  <section id="valley" aria-label="The valley, a 3D map of the roadmap" hidden>
+    <canvas id="view" tabindex="0" role="img" aria-label="A small castle valley in the style of an old console game. Finished parts are solid buildings, ideas are see-through. The written list says the same things."></canvas>
+    <div id="labels"></div>
+    <p id="wait" role="status">Raising the drawbridge…</p>
+    <div id="key" role="group" aria-label="What the landmarks mean. Choose one to show only those."></div>
+    <div id="tools">
+      <button id="nearer" type="button" aria-label="Closer">+</button>
+      <button id="farther" type="button" aria-label="Farther away">−</button>
+      <button id="dusk" type="button" aria-pressed="false">Dusk</button>
+      <button id="home" type="button" aria-label="Whole valley"><span class="big">Whole valley</span><span class="wee">All</span></button>
+    </div>
+    <aside id="card" aria-live="polite" hidden></aside>
+  </section>
+  <section id="list" tabindex="-1" aria-label="The roadmap as a written list"></section>
+</main>
+<noscript><p class="plain">This page needs JavaScript to draw the roadmap. The words themselves are in <a href="roadmap-data.js">roadmap-data.js</a>.</p></noscript>
+<script src="roadmap-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
