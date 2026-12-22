@@ -1,6 +1,9 @@
 {
   "version": 1,
   "items": [
+    {"id": "update-08-2", "date": "2026-12-22", "kind": "Update", "title": "Hold it properly",
+     "text": "Fish hang by the tail and flop about. Meat is held by the bone, bottles by the neck, pies on an open palm, and casks and logs in both arms. Your friends can see what you are carrying, too.",
+     "url": "changelog.html#update-08-2"},
     {"id": "update-08-1", "date": "2026-12-22", "kind": "Update", "title": "Update 08.1",
      "text": "If the game ever closes by itself, it now offers to send what happened so it can be fixed. In the browser, sneaking with Ctrl no longer closes the tab, and linking your PC and phone connects properly.",
      "url": "changelog.html#update-08-1"},
