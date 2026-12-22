@@ -1,6 +1,9 @@
 {
   "version": 1,
   "items": [
+    {"id": "one-game", "date": "2026-12-22", "kind": "New", "title": "One game on your PC and phone",
+     "text": "Link the two with a short code, once, and your own world follows you between them. You can also report bugs on the site now, without an account.",
+     "url": "faq.html"},
     {"id": "update-08", "date": "2026-12-22", "kind": "Update", "title": "Update 08, and a launcher",
      "text": "The launcher downloads the game and updates it for you. New in 08: trees that grow back, workbench and furnace menus, a spit you build by hand, beds at the inn, and a jail that holds you.",
      "url": "changelog.html#update-08"},
