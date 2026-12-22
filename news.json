@@ -1,6 +1,9 @@
 {
   "version": 1,
   "items": [
+    {"id": "browser-night", "date": "2026-12-22", "kind": "Play in the browser", "title": "Stars, a real bar, and an older forest",
+     "text": "New in the browser version: a painted night sky with rare moons, a camp with proper tents, fires that burn, a bar in the inn, dogs you can train, and stumps wider than a cottage. If you played before, it now updates itself.",
+     "url": "play/"},
     {"id": "phone-build", "date": "2026-12-22", "kind": "Play in the browser", "title": "The phone version works now",
      "text": "The browser version has new touch controls and pages, and runs about four times faster on our test. It is single-player.",
      "url": "play/"},
