@@ -1,38 +1,102 @@
 {
   "version": 1,
   "items": [
-    {"id": "update-08-3", "date": "2026-12-22", "kind": "Update", "title": "Pick up a controller",
-     "text": "The whole game works from a controller now: every page, building, a belt wheel, and writing without a keyboard. You can feel hits and bites, and change any button. Ladders climb with the stick, on phones too.",
-     "url": "changelog.html#update-08-3"},
-    {"id": "update-08-2", "date": "2026-12-22", "kind": "Update", "title": "Hold it properly",
-     "text": "Fish hang by the tail and flop about. Meat is held by the bone, bottles by the neck, pies on an open palm, and casks and logs in both arms. Your friends can see what you are carrying, too.",
-     "url": "changelog.html#update-08-2"},
-    {"id": "update-08-1", "date": "2026-12-22", "kind": "Update", "title": "Update 08.1",
-     "text": "If the game ever closes by itself, it now offers to send what happened so it can be fixed. In the browser, sneaking with Ctrl no longer closes the tab, and linking your PC and phone connects properly.",
-     "url": "changelog.html#update-08-1"},
-    {"id": "one-game", "date": "2026-12-22", "kind": "New", "title": "One game on your PC and phone",
-     "text": "Link the two with a short code, once, and your own world follows you between them. You can also report bugs on the site now, without an account.",
-     "url": "faq.html"},
-    {"id": "update-08", "date": "2026-12-22", "kind": "Update", "title": "Update 08, and a launcher",
-     "text": "The launcher downloads the game and updates it for you. New in 08: trees that grow back, workbench and furnace menus, a spit you build by hand, beds at the inn, and a jail that holds you.",
-     "url": "changelog.html#update-08"},
-    {"id": "trees", "date": "2026-12-22", "kind": "Play in the browser", "title": "New trees",
-     "text": "The box trees are gone. Trees now have roots, bark, real branches and proper leaves, and the trunk, stump and logs all match. In the browser now, and in the next Windows update.",
-     "url": "play/"},
-    {"id": "browser-night", "date": "2026-12-22", "kind": "Play in the browser", "title": "Stars, a real bar, and an older forest",
-     "text": "New in the browser version: a night sky with stars and a few rare moons, a better camp, fires that burn you, a bar in the inn, dogs you can train, and giant tree stumps. It also updates itself now.",
-     "url": "play/"},
-    {"id": "phone-build", "date": "2026-12-22", "kind": "Play in the browser", "title": "The phone version works now",
-     "text": "New touch controls and menus, and it runs about four times faster in testing. Single-player only.",
-     "url": "play/"},
-    {"id": "roadmap", "date": "2026-12-22", "kind": "Roadmap", "title": "The roadmap is up",
-     "text": "It's a small 3D valley. Solid means it's in the game, see-through means it's planned. There's a normal list too.",
-     "url": "roadmap/"},
-    {"id": "update-07", "date": "2026-12-22", "kind": "Update", "title": "Update 07, and a new name",
-     "text": "Castle World is now Ash & Bell. A palace you can walk through, taverns, brewing, better fighting, and servers you run yourself.",
-     "url": "changelog.html#update-07"},
-    {"id": "update-05", "date": "2026-12-21", "kind": "Update", "title": "Update 05",
-     "text": "Town councils, watch duty and raids, five great houses, a six-layer mine, dams, and a very large flying machine.",
-     "url": "changelog.html#update-05"}
-  ]
+    {
+      "id": "update-08-4",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Voices and music",
+      "text": "Everyone has their own voice now, and keeps it. There are 24 pieces of music while you play, for places, fights and nights, with its own slider. The game is also better at noticing your controller, and tells you if Steam is in the way.",
+      "url": "changelog.html#update-08-4"
+    },
+    {
+      "id": "update-08-3",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Pick up a controller",
+      "text": "The whole game works from a controller now: every page, building, a belt wheel, and writing without a keyboard. You can feel hits and bites, and change any button. Ladders climb with the stick, on phones too.",
+      "url": "changelog.html#update-08-3"
+    },
+    {
+      "id": "update-08-2",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Hold it properly",
+      "text": "Fish hang by the tail and flop about. Meat is held by the bone, bottles by the neck, pies on an open palm, and casks and logs in both arms. Your friends can see what you are carrying, too.",
+      "url": "changelog.html#update-08-2"
+    },
+    {
+      "id": "update-08-1",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Update 08.1",
+      "text": "If the game ever closes by itself, it now offers to send what happened so it can be fixed. In the browser, sneaking with Ctrl no longer closes the tab, and linking your PC and phone connects properly.",
+      "url": "changelog.html#update-08-1"
+    },
+    {
+      "id": "one-game",
+      "date": "2026-12-22",
+      "kind": "New",
+      "title": "One game on your PC and phone",
+      "text": "Link the two with a short code, once, and your own world follows you between them. You can also report bugs on the site now, without an account.",
+      "url": "faq.html"
+    },
+    {
+      "id": "update-08",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Update 08, and a launcher",
+      "text": "The launcher downloads the game and updates it for you. New in 08: trees that grow back, workbench and furnace menus, a spit you build by hand, beds at the inn, and a jail that holds you.",
+      "url": "changelog.html#update-08"
+    },
+    {
+      "id": "trees",
+      "date": "2026-12-22",
+      "kind": "Play in the browser",
+      "title": "New trees",
+      "text": "The box trees are gone. Trees now have roots, bark, real branches and proper leaves, and the trunk, stump and logs all match. In the browser now, and in the next Windows update.",
+      "url": "play/"
+    },
+    {
+      "id": "browser-night",
+      "date": "2026-12-22",
+      "kind": "Play in the browser",
+      "title": "Stars, a real bar, and an older forest",
+      "text": "New in the browser version: a night sky with stars and a few rare moons, a better camp, fires that burn you, a bar in the inn, dogs you can train, and giant tree stumps. It also updates itself now.",
+      "url": "play/"
+    },
+    {
+      "id": "phone-build",
+      "date": "2026-12-22",
+      "kind": "Play in the browser",
+      "title": "The phone version works now",
+      "text": "New touch controls and menus, and it runs about four times faster in testing. Single-player only.",
+      "url": "play/"
+    },
+    {
+      "id": "roadmap",
+      "date": "2026-12-22",
+      "kind": "Roadmap",
+      "title": "The roadmap is up",
+      "text": "It's a small 3D valley. Solid means it's in the game, see-through means it's planned. There's a normal list too.",
+      "url": "roadmap/"
+    },
+    {
+      "id": "update-07",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Update 07, and a new name",
+      "text": "Castle World is now Ash & Bell. A palace you can walk through, taverns, brewing, better fighting, and servers you run yourself.",
+      "url": "changelog.html#update-07"
+    },
+    {
+      "id": "update-05",
+      "date": "2026-12-21",
+      "kind": "Update",
+      "title": "Update 05",
+      "text": "Town councils, watch duty and raids, five great houses, a six-layer mine, dams, and a very large flying machine.",
+      "url": "changelog.html#update-05"
+    }
+  ],
+  "latest": "0.8.4"
 }

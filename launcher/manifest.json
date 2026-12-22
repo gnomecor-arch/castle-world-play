@@ -1,22 +1,21 @@
 {
  "app": "ash-and-bell",
- "number": 5,
- "version": "0.8.3",
- "label": "Update 08.3",
+ "number": 6,
+ "version": "0.8.4",
+ "label": "Update 08.4",
  "net": "8",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "Controllers work on every page, with the buttons shown along the bottom",
-  "Hold LB or RB for a wheel of your whole belt",
-  "Pick letters with the stick for names, chat and searches",
-  "Smoother aim, shaking for hits and fish, and a controller settings page",
-  "Ladders climb with the stick, on phones too"
+  "Everyone has their own voice now: over 250 new spoken lines, one voice per character",
+  "24 pieces of music while you play, with a slider in Settings",
+  "New sounds for the palace kitchen, the bell tower and finding somewhere new",
+  "The title screen says when it can see your controller, and what to do when Steam is hiding it"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.8.3/AshAndBell-0.8.3-Windows.zip",
-  "size": 339941331,
-  "sha256": "3e809a859923e856ae661199ac02bceed4bcc8d2807c123ad749190dc8b8b56e"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.8.4/AshAndBell-0.8.4-Windows.zip",
+  "size": 369484843,
+  "sha256": "9640cbed6d1be22798427c375c60671bce7363de6a23661017c9604f004df943"
  },
  "files": [
   {
@@ -31,8 +30,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 259468696,
-   "sha256": "ddea83e6aabfd3f89134a0b88aca3d3202a04421f42af06ca1f1417472e00b02"
+   "size": 289664452,
+   "sha256": "51f36fb583ce476209e2551ff84c967782aea8164e4637ca5ae236f797265a14"
   },
   {
    "path": "GODOT_LICENSE.txt",
