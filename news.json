@@ -1,6 +1,9 @@
 {
   "version": 1,
   "items": [
+    {"id": "update-08-1", "date": "2026-12-22", "kind": "Update", "title": "Update 08.1",
+     "text": "If the game ever closes by itself, it now offers to send what happened so it can be fixed. In the browser, sneaking with Ctrl no longer closes the tab, and linking your PC and phone connects properly.",
+     "url": "changelog.html#update-08-1"},
     {"id": "one-game", "date": "2026-12-22", "kind": "New", "title": "One game on your PC and phone",
      "text": "Link the two with a short code, once, and your own world follows you between them. You can also report bugs on the site now, without an account.",
      "url": "faq.html"},
