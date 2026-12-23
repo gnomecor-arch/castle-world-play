@@ -1,21 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 11,
- "version": "0.10.2",
- "label": "Update 10.2",
- "net": "10",
+ "number": 12,
+ "version": "0.11.0",
+ "label": "Update 11",
+ "net": "11",
  "exe": "AshAndBell.exe",
- "published": "2026-12-22",
+ "published": "2026-12-23",
  "notes": [
-  "The start tells you how much to gather and where the nearest tree is",
-  "After the fire, the game helps you build your first house",
-  "Join codes send less, so more people can use them in a day",
-  "Works with servers already on Update 10"
+  "Roofs that join up: corners, ridges, valleys and a point",
+  "Turn what you build to any angle: hold R or roll the wheel",
+  "People in the street have odd chats and small deals",
+  "Hunger warns you and can't kill you, and nothing unseen can bite you",
+  "Break rocks with your bare hands if you have no pickaxe",
+  "Everybody on a server needs this update"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.10.2/AshAndBell-0.10.2-Windows.zip",
-  "size": 376783766,
-  "sha256": "f77a1e18aeb4c07612a84ea85a338e82359f1d6ea8f1fb3f8c98dc3e1130ed65"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.11.0/AshAndBell-0.11.0-Windows.zip",
+  "size": 376853271,
+  "sha256": "7b82aaafe14f8718f990faeecf7ebf55797c68a2c0d8fd014bafa980b6b398d5"
  },
  "files": [
   {
@@ -30,8 +32,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 297169708,
-   "sha256": "9b7c112d002a5485315b5ef48154d57b604f00ab77f4e67bcb6f06c844fbf372"
+   "size": 297241796,
+   "sha256": "7602bbfca578be1db328c4bad802719a6435ae7c2496a7d0079729cd0a591c11"
   },
   {
    "path": "GODOT_LICENSE.txt",
