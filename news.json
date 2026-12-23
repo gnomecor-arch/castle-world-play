@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-11-1",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "Load the furnace and walk off",
+      "text": "Furnaces keep working while you're away. Pick exactly how many of something to drop, store or hand over. Tools wear out and break now, and you can make another rusty axe by hand. Friends can see you turn the spit. Works with servers already on Update 11.",
+      "url": "changelog.html#update-11-1"
+    },
+    {
       "id": "update-11",
       "date": "2026-12-22",
       "kind": "Update",
@@ -146,5 +154,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.11.0"
+  "latest": "0.11.1"
 }

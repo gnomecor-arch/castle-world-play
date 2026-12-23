@@ -1,23 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 12,
- "version": "0.11.0",
- "label": "Update 11",
+ "number": 13,
+ "version": "0.11.1",
+ "label": "Update 11.1",
  "net": "11",
  "exe": "AshAndBell.exe",
  "published": "2026-12-23",
  "notes": [
-  "Roofs that join up: corners, ridges, valleys and a point",
-  "Turn what you build to any angle: hold R or roll the wheel",
-  "People in the street have odd chats and small deals",
-  "Hunger warns you and can't kill you, and nothing unseen can bite you",
-  "Break rocks with your bare hands if you have no pickaxe",
-  "Everybody on a server needs this update"
+  "Load a furnace, walk off, and the metal waits for you",
+  "Pick exactly how many to drop, store, trade or hand over",
+  "Tools wear out and break; make another rusty axe by hand",
+  "Friends can see you turn the spit, sit, use the latrine, climb, eat, fish and more",
+  "Porch steps snap onto foundations",
+  "Works with servers already on Update 11"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.11.0/AshAndBell-0.11.0-Windows.zip",
-  "size": 376853271,
-  "sha256": "7b82aaafe14f8718f990faeecf7ebf55797c68a2c0d8fd014bafa980b6b398d5"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.11.1/AshAndBell-0.11.1-Windows.zip",
+  "size": 377086524,
+  "sha256": "850473cd3334bcfbece66405ba13b9d4632eea887ab09417a7e5fd2b6b70cf72"
  },
  "files": [
   {
@@ -32,8 +32,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 297241796,
-   "sha256": "7602bbfca578be1db328c4bad802719a6435ae7c2496a7d0079729cd0a591c11"
+   "size": 297483424,
+   "sha256": "84f8f6ea22713137f42c77a722942ba22eebbce0e1a8aa276eb6fa53c3bdbec6"
   },
   {
    "path": "GODOT_LICENSE.txt",
