@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-10-2",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "An easier first ten minutes",
+      "text": "The game points you to the nearest tree, tells you how much to gather, and then helps you put up your first house. Works with servers already on Update 10.",
+      "url": "changelog.html#update-10-2"
+    },
+    {
       "id": "update-10-1",
       "date": "2026-12-22",
       "kind": "Update",
@@ -130,5 +138,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.10.1"
+  "latest": "0.10.2"
 }

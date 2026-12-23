@@ -1,21 +1,21 @@
 {
  "app": "ash-and-bell",
- "number": 10,
- "version": "0.10.1",
- "label": "Update 10.1",
+ "number": 11,
+ "version": "0.10.2",
+ "label": "Update 10.2",
  "net": "10",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "The tavern sings about the goose once a night",
-  "87 new spoken lines: more hellos and more small talk from everybody",
-  "New sounds for the Weighhouse, letters, friends, towns, horses and the morning caravan",
+  "The start tells you how much to gather and where the nearest tree is",
+  "After the fire, the game helps you build your first house",
+  "Join codes send less, so more people can use them in a day",
   "Works with servers already on Update 10"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.10.1/AshAndBell-0.10.1-Windows.zip",
-  "size": 376780753,
-  "sha256": "8ff80c06ef0fd6122d3db2ad6c510da2f8a65b58dd60a5be44619a26d40032f3"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.10.2/AshAndBell-0.10.2-Windows.zip",
+  "size": 376783766,
+  "sha256": "f77a1e18aeb4c07612a84ea85a338e82359f1d6ea8f1fb3f8c98dc3e1130ed65"
  },
  "files": [
   {
@@ -30,8 +30,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 297166604,
-   "sha256": "8eb01344bab76207afd341ac67e07f496df3c0425149af9b36e4278b3a207ed3"
+   "size": 297169708,
+   "sha256": "9b7c112d002a5485315b5ef48154d57b604f00ab77f4e67bcb6f06c844fbf372"
   },
   {
    "path": "GODOT_LICENSE.txt",
