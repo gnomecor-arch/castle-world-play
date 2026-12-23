@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-13",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "A new castle town, and wolves after dark",
+      "text": "Eight market stalls, houses you can go into, a farm outside the gate, bounty boards, and a good reason to be home by nightfall. Everybody on a server needs this update.",
+      "url": "update-13.html"
+    },
+    {
       "id": "update-12",
       "date": "2026-12-23",
       "kind": "Update",
@@ -162,5 +170,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.12.0"
+  "latest": "0.13.0"
 }
