@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-10",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Talk, trade and find your friends",
+      "text": "Talk out loud to whoever is near you, split a penny to become friends, and sell things at the Grand Weighhouse while you're offline. Everybody on a server needs this update.",
+      "url": "changelog.html#update-10"
+    },
+    {
       "id": "update-09-1",
       "date": "2026-12-22",
       "kind": "Update",
@@ -114,5 +122,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.9.1"
+  "latest": "0.10.0"
 }

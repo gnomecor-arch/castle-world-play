@@ -1,21 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 8,
- "version": "0.9.1",
- "label": "Update 09.1",
- "net": "9",
+ "number": 9,
+ "version": "0.10.0",
+ "label": "Update 10",
+ "net": "10",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "Phones: the stick follows your thumb",
-  "Phones: messages are one small line, out of the middle of the screen",
-  "Phones: far less stuttering near towns and new land",
-  "Works with friends and servers still on Update 09"
+  "Talk out loud: people near you hear you. Turn it on under People in your book",
+  "Friends: split a penny with somebody, then see where they play, join them and send letters",
+  "The Grand Weighhouse: one market for the whole server, trading while you are away",
+  "Report a player, and local chat for the people near you",
+  "Everybody on a server needs this update"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.9.1/AshAndBell-0.9.1-Windows.zip",
-  "size": 370380484,
-  "sha256": "26db8fb3a35934b1b0677c9b4639a95a956ae69194f177f530d635e62feb8d36"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.10.0/AshAndBell-0.10.0-Windows.zip",
+  "size": 370449407,
+  "sha256": "67bd189ed943997ccb26e58a6166b66eee6d8070f0ef649a2330e707bd2aeef1"
  },
  "files": [
   {
@@ -30,8 +31,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 290573916,
-   "sha256": "a7fdca2812c7f9ff98ea672836551b06879a1e33cfd8ae300ce6f8f6a9704237"
+   "size": 290645644,
+   "sha256": "9116f55ab808776489bc0848f8b5c3ff80ea87bac3e5356e70becf886a7fc2a4"
   },
   {
    "path": "GODOT_LICENSE.txt",
