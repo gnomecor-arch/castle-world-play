@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-12",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "Update 12 is out, and it's the big one",
+      "text": "Six new peoples to play, wings that work, eight weapons, sieges done again, round towers, cows and sheep, and Tyme's Place. Everybody on a server needs this update.",
+      "url": "update-12.html"
+    },
+    {
       "id": "update-11-1",
       "date": "2026-12-23",
       "kind": "Update",
@@ -154,5 +162,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.11.1"
+  "latest": "0.12.0"
 }

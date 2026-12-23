@@ -1,23 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 13,
- "version": "0.11.1",
- "label": "Update 11.1",
- "net": "11",
+ "number": 14,
+ "version": "0.12.0",
+ "label": "Update 12",
+ "net": "12",
  "exe": "AshAndBell.exe",
  "published": "2026-12-23",
  "notes": [
-  "Load a furnace, walk off, and the metal waits for you",
-  "Pick exactly how many to drop, store, trade or hand over",
-  "Tools wear out and break; make another rusty axe by hand",
-  "Friends can see you turn the spit, sit, use the latrine, climb, eat, fish and more",
-  "Porch steps snap onto foundations",
-  "Works with servers already on Update 11"
+  "Six new peoples to play, and the Veyr can fly",
+  "Eight new weapons, two new paths and a rebuilt bow",
+  "Sieges done again, round towers, better towns and Tyme's Place",
+  "Cows, sheep, goats, foxes, bears and five side jobs",
+  "Everybody on a server needs this update"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.11.1/AshAndBell-0.11.1-Windows.zip",
-  "size": 377086524,
-  "sha256": "850473cd3334bcfbece66405ba13b9d4632eea887ab09417a7e5fd2b6b70cf72"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.12.0/AshAndBell-0.12.0-Windows.zip",
+  "size": 407506736,
+  "sha256": "b02d2dccf7869ba6dcf28ea4261637916f845bbb9bac35a3ece80a5ea8a7a06e"
  },
  "files": [
   {
@@ -32,8 +31,18 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 297483424,
-   "sha256": "84f8f6ea22713137f42c77a722942ba22eebbce0e1a8aa276eb6fa53c3bdbec6"
+   "size": 328489352,
+   "sha256": "c2a22b09bec5501e30f00b43d1f52fa60e0c7a52616de2900686763a5ae5ada2"
+  },
+  {
+   "path": "Font licence - Alegreya Sans.txt",
+   "size": 4405,
+   "sha256": "0677891e6a143f297350d260ad766ad33bfc18ed5fa4f213acf648d6b597ec1a"
+  },
+  {
+   "path": "Font licence - Cinzel.txt",
+   "size": 4383,
+   "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
   },
   {
    "path": "GODOT_LICENSE.txt",
@@ -42,8 +51,13 @@
   },
   {
    "path": "README.txt",
-   "size": 7915,
-   "sha256": "bc4b02b0e5cca726db1ff31393901e73e4cfb61f1bb7050d2433c902c406827c"
+   "size": 9103,
+   "sha256": "4b23ea6b685fc676c72d9a999e5c21c2d61ae70388548461fb5ae0047cd88fcc"
   }
- ]
+ ],
+ "launcher": {
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.12.0/AshAndBellLauncher.exe",
+  "size": 1117184,
+  "sha256": "0973033e7b6a8cd0fa7c63d464b5dcd9ccaf1bbb7ed92538d963cd252128cfb0"
+ }
 }
