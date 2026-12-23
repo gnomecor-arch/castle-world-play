@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-10-1",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "The tavern has a song now",
+      "text": "Greta's goose song, sung by the whole room once a night. Everyone in the castle and the towns has more to say, and the market, letters, towns and horses have their own sounds. Works with servers already on Update 10.",
+      "url": "changelog.html#update-10-1"
+    },
+    {
       "id": "update-10",
       "date": "2026-12-22",
       "kind": "Update",
@@ -122,5 +130,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.10.0"
+  "latest": "0.10.1"
 }

@@ -1,22 +1,21 @@
 {
  "app": "ash-and-bell",
- "number": 9,
- "version": "0.10.0",
- "label": "Update 10",
+ "number": 10,
+ "version": "0.10.1",
+ "label": "Update 10.1",
  "net": "10",
  "exe": "AshAndBell.exe",
  "published": "2026-12-22",
  "notes": [
-  "Talk out loud: people near you hear you. Turn it on under People in your book",
-  "Friends: split a penny with somebody, then see where they play, join them and send letters",
-  "The Grand Weighhouse: one market for the whole server, trading while you are away",
-  "Report a player, and local chat for the people near you",
-  "Everybody on a server needs this update"
+  "The tavern sings about the goose once a night",
+  "87 new spoken lines: more hellos and more small talk from everybody",
+  "New sounds for the Weighhouse, letters, friends, towns, horses and the morning caravan",
+  "Works with servers already on Update 10"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.10.0/AshAndBell-0.10.0-Windows.zip",
-  "size": 370449407,
-  "sha256": "67bd189ed943997ccb26e58a6166b66eee6d8070f0ef649a2330e707bd2aeef1"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.10.1/AshAndBell-0.10.1-Windows.zip",
+  "size": 376780753,
+  "sha256": "8ff80c06ef0fd6122d3db2ad6c510da2f8a65b58dd60a5be44619a26d40032f3"
  },
  "files": [
   {
@@ -31,8 +30,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 290645644,
-   "sha256": "9116f55ab808776489bc0848f8b5c3ff80ea87bac3e5356e70becf886a7fc2a4"
+   "size": 297166604,
+   "sha256": "8eb01344bab76207afd341ac67e07f496df3c0425149af9b36e4278b3a207ed3"
   },
   {
    "path": "GODOT_LICENSE.txt",
