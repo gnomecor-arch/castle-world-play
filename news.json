@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-14",
+      "date": "2026-12-24",
+      "kind": "Update",
+      "title": "Supper at Ashcrown and the winter post",
+      "text": "Your present is under the tree in camp. Post a parcel to a friend who is away, take a courier job or put supper on the table at Ashcrown. Three story chapters and Harrow are open. Everyone needs Update 14.",
+      "url": "changelog.html#update-14"
+    },
+    {
       "id": "update-13-1",
       "date": "2026-12-23",
       "kind": "Update",
@@ -178,5 +186,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.13.1"
+  "latest": "0.14.0"
 }

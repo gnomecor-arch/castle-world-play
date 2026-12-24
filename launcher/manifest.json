@@ -1,20 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 16,
- "version": "0.13.1",
- "label": "Update 13.1",
- "net": "13",
+ "number": 17,
+ "version": "0.14.0",
+ "label": "Update 14",
+ "net": "14",
  "exe": "AshAndBell.exe",
- "published": "2026-12-23",
+ "published": "2026-12-24",
  "notes": [
-  "The one-time character change on the Character page lets you pick a people now",
-  "If you used it on the broken page, you have it back",
-  "Works with servers already on Update 13"
+  "Christmas at Ashcrown. Bring bread, fruit and supper to the long table beside the tree. Ring the bell and pull up a chair.",
+  "Winter post. Hold a gift at a tree, pick a visitor to this world and seal it. They can collect it here even after you log out.",
+  "Six repeatable courier jobs pay coin and earn a painted post box. Every character has a present waiting under the tree.",
+  "Three story chapters, the Harrow ashlands, roaming night patrols, fitted packs, new cave entrances and the farm crew back online.",
+  "Everyone playing together needs Update 14."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.13.1/AshAndBell-0.13.1-Windows.zip",
-  "size": 430587659,
-  "sha256": "e25f603983dddc459ee1490a8c3ff0c8056ffb78ad48981d955de84d8d71a2d7"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.14.0/AshAndBell-0.14.0-Windows.zip",
+  "size": 433364031,
+  "sha256": "3183adeae7820be09c6f8412b4d7d3c09b265ced7a98660ab9b5fc06d8993095"
  },
  "files": [
   {
@@ -29,8 +31,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 351850976,
-   "sha256": "fa8fa8026775d9fc5453f5dbbb988de25229c5873ff81d502d6ed00c30e80f74"
+   "size": 354699320,
+   "sha256": "d2881da237477dd46231cf2f786521160668a682b444ff6a5e8c9f2ef19679fa"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
@@ -49,13 +51,13 @@
   },
   {
    "path": "README.txt",
-   "size": 9757,
-   "sha256": "f5731516256419768865f7ab67339b66f2d3c0e335a923e0efc2499d1cfdc53c"
+   "size": 10312,
+   "sha256": "89569407af9c6ff5645600358642adfbd563eac391465b32b58db34dccaa94ca"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.13.1/AshAndBellLauncher.exe",
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.14.0/AshAndBellLauncher.exe",
   "size": 1117184,
-  "sha256": "f04b27eee09b847373f0f86071309ed10a3a37c27e5fda3b0e77a2e5b6391b4e"
+  "sha256": "155d662034a974705836e96efb24ca5665fb9b628c4f87b8bfb39a36b8c9cc23"
  }
 }
