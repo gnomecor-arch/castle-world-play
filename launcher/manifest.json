@@ -1,22 +1,20 @@
 {
  "app": "ash-and-bell",
- "number": 15,
- "version": "0.13.0",
- "label": "Update 13",
+ "number": 16,
+ "version": "0.13.1",
+ "label": "Update 13.1",
  "net": "13",
  "exe": "AshAndBell.exe",
  "published": "2026-12-23",
  "notes": [
-  "The castle town is rebuilt, with a market that buys your crops and houses you can go into",
-  "A farm, an orchard and a windmill outside the gate",
-  "Nights are dangerous: get to a fire or a roof",
-  "Bounty boards, and a quest that helps you start a town",
-  "Everybody on a server needs this update"
+  "The one-time character change on the Character page lets you pick a people now",
+  "If you used it on the broken page, you have it back",
+  "Works with servers already on Update 13"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.13.0/AshAndBell-0.13.0-Windows.zip",
-  "size": 430587969,
-  "sha256": "5fb8ba976df99ce5633458b255f4ca53487df647957ff2a832f543ba44d72964"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.13.1/AshAndBell-0.13.1-Windows.zip",
+  "size": 430587659,
+  "sha256": "e25f603983dddc459ee1490a8c3ff0c8056ffb78ad48981d955de84d8d71a2d7"
  },
  "files": [
   {
@@ -31,8 +29,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 351861568,
-   "sha256": "14bc1dce0aa3ba03bc5bf118891f2bcb99266504bfe84b4123adb464e336ce03"
+   "size": 351850976,
+   "sha256": "fa8fa8026775d9fc5453f5dbbb988de25229c5873ff81d502d6ed00c30e80f74"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
@@ -51,13 +49,13 @@
   },
   {
    "path": "README.txt",
-   "size": 9755,
-   "sha256": "2e580b32085ca6b712d8d1c352ea1eff9f4a75200b125d4f9444f0c3a9ed6044"
+   "size": 9757,
+   "sha256": "f5731516256419768865f7ab67339b66f2d3c0e335a923e0efc2499d1cfdc53c"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.13.0/AshAndBellLauncher.exe",
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.13.1/AshAndBellLauncher.exe",
   "size": 1117184,
-  "sha256": "8039ae686a32d58a2cab1dff196ec83749b524cfc8e9c5b0479dea8e7bffdc5e"
+  "sha256": "f04b27eee09b847373f0f86071309ed10a3a37c27e5fda3b0e77a2e5b6391b4e"
  }
 }

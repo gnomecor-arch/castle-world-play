@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-13-1",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "Your one free character change works now",
+      "text": "The button on the Character page opened the tailor by mistake, so there was no way to pick a people. It opens the whole thing now. If you already used your change on the broken page, you have it back. Works with servers already on Update 13.",
+      "url": "changelog.html#update-13-1"
+    },
+    {
       "id": "update-13",
       "date": "2026-12-23",
       "kind": "Update",
@@ -170,5 +178,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.13.0"
+  "latest": "0.13.1"
 }
