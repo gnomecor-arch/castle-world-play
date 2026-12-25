@@ -1,1 +1,9 @@
-{"servers":[{"name":"Ash & Bell","address":"stalling-sled.tun.ply.gg:42090","id":"3e7100517cb8422e"},{"name":"Ash & Bell","address":"147.185.221.218:42090","id":"3e7100517cb8422e"}]}
+{
+  "servers": [
+    {
+      "name": "Ash & Bell",
+      "address": "147.185.221.218:42090",
+      "id": "3e7100517cb8422e"
+    }
+  ]
+}
