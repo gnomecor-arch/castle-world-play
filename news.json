@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-15",
+      "date": "2026-12-25",
+      "kind": "Update",
+      "title": "Tabletop decorating, away sieges and town expansion",
+      "text": "Items sit cleanly on tables and stacks, swords hang upright and axes lean against walls, dedicated servers resolve sieges while you are away, mounted first-person view is higher, and towns can expand their boundaries with cosmetic smith finishes and an easel paintbrush. Everyone needs Update 15.",
+      "url": "changelog.html#update-15"
+    },
+    {
       "id": "update-14",
       "date": "2026-12-24",
       "kind": "Update",
@@ -186,5 +194,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.14.0"
+  "latest": "0.15.0"
 }
