@@ -1,20 +1,18 @@
 {
  "app": "ash-and-bell",
- "number": 20,
- "version": "0.15.1",
- "label": "Update 15.1",
+ "number": 21,
+ "version": "0.15.2",
+ "label": "Update 15.2",
  "net": "15",
  "exe": "AshAndBell.exe",
  "published": "2026-12-25",
  "notes": [
-  "Display a shield and two swords together. Roll and carry paintings to hang elsewhere.",
-  "Captains drop their visible gear. All three Engineering folios now have bench tests.",
-  "Adjusted Odo's raw-material trade limits and fixed controller, cave, and saved-settler issues."
+  "Fix joining by the Playit hostname on Windows. Enter stalling-sled.tun.ply.gg:42090. Co-op protocol 15."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.1/AshAndBell-0.15.1-Windows.zip",
-  "size": 433545498,
-  "sha256": "8bdb710ed65c1f28418e560184adc2e84890d60104a60f79138746309f50a020"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.2/AshAndBell-0.15.2-Windows.zip",
+  "size": 433545755,
+  "sha256": "b6f8e5d1e73185e89673077c3f99923467839fbbf896c56545e5751acb9e2d40"
  },
  "files": [
   {
@@ -29,8 +27,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 354871720,
-   "sha256": "d2ff2983a454ef82f97c3edace1555563a2eac57399ae6c9c00c6f173196b5ac"
+   "size": 354871928,
+   "sha256": "4a17a46509ae17da157d0752acbbc4cdb48a908b2fe1664ae39ba10e9e5b08cb"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
