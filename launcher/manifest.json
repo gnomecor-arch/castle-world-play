@@ -1,22 +1,20 @@
 {
  "app": "ash-and-bell",
- "number": 19,
- "version": "0.15.0",
- "label": "Update 15",
+ "number": 20,
+ "version": "0.15.1",
+ "label": "Update 15.1",
  "net": "15",
  "exe": "AshAndBell.exe",
  "published": "2026-12-25",
  "notes": [
-  "Tabletop and decorating overhaul: props and stacks sit flush across all ten finishes, swords hang upright, axes lean against walls, and co-op decorating respects town and parcel claims.",
-  "Away sieges on dedicated servers with Great Gate health visible within 48 metres and guest journal entries.",
-  "Higher first-person mounted viewpoint over the horse's neck and cleaner touch/controller riding and sneak controls.",
-  "Combat, gear, Weighhouse, worn bandit loot and interactive engineering bench updates, plus paid town boundary expansion, cosmetic smith finishes and an easel paintbrush.",
-  "Everyone playing together needs Update 15."
+  "Display a shield and two swords together. Roll and carry paintings to hang elsewhere.",
+  "Captains drop their visible gear. All three Engineering folios now have bench tests.",
+  "Adjusted Odo's raw-material trade limits and fixed controller, cave, and saved-settler issues."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.0/AshAndBell-0.15.0-Windows.zip",
-  "size": 433532662,
-  "sha256": "b0b69b2e8ebe4725bf31045d89cf65a16b57cf065a5805ea99e56b560ea644ba"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.1/AshAndBell-0.15.1-Windows.zip",
+  "size": 433545498,
+  "sha256": "8bdb710ed65c1f28418e560184adc2e84890d60104a60f79138746309f50a020"
  },
  "files": [
   {
@@ -31,8 +29,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 354855832,
-   "sha256": "20f0304b7fdf55c0ebd74ad8eaf209ea9ec66a426fcdb88be716ae19f1d8a73e"
+   "size": 354871720,
+   "sha256": "d2ff2983a454ef82f97c3edace1555563a2eac57399ae6c9c00c6f173196b5ac"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
@@ -51,12 +49,12 @@
   },
   {
    "path": "README.txt",
-   "size": 11067,
-   "sha256": "8825e4f07745cace99928338726388aab214cc9c62a7ad1814bbb3c63521d54b"
+   "size": 7915,
+   "sha256": "bc4b02b0e5cca726db1ff31393901e73e4cfb61f1bb7050d2433c902c406827c"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.0/AshAndBellLauncher.exe",
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.1/AshAndBellLauncher.exe",
   "size": 1117184,
   "sha256": "3345ce8b2aa0cf924c9c202311be0f8c59ce1091edd91798f440d5e97a51a57a"
  }
