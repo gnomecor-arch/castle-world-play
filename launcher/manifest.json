@@ -1,6 +1,6 @@
 {
  "app": "ash-and-bell",
- "number": 18,
+ "number": 19,
  "version": "0.15.0",
  "label": "Update 15",
  "net": "15",
@@ -15,8 +15,8 @@
  ],
  "package": {
   "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.0/AshAndBell-0.15.0-Windows.zip",
-  "size": 433532661,
-  "sha256": "17b3dedbc1fea0a43d8356ed6da9c6591cd50ba77dcdd73da19223ab0460f233"
+  "size": 433532662,
+  "sha256": "b0b69b2e8ebe4725bf31045d89cf65a16b57cf065a5805ea99e56b560ea644ba"
  },
  "files": [
   {
@@ -31,8 +31,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 354855816,
-   "sha256": "4a2f80036f2e24343ca7d38f4754a84e39043d7975cf28a9b0e48970eea8032c"
+   "size": 354855832,
+   "sha256": "20f0304b7fdf55c0ebd74ad8eaf209ea9ec66a426fcdb88be716ae19f1d8a73e"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
