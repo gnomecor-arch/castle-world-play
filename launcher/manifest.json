@@ -1,23 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 23,
- "version": "0.17.0",
- "label": "Update 17",
- "net": "17",
+ "number": 24,
+ "version": "0.18.0",
+ "label": "Update 18",
+ "net": "18",
  "exe": "AshAndBell.exe",
  "published": "2026-12-26",
  "notes": [
-  "Forge at your own anvil. Hammer the bright part, reheat it in the coals, then quench it in the bucket.",
-  "Turn the spit yourself. Stop, and the side facing the fire burns.",
-  "Fish run and fight now. Lean the rod against them and reel while they rest. Phones can finally reel.",
-  "Haggle over a price before you buy. Push too far and you pay more until morning.",
-  "Every anvil has its own coals, bellows and water bucket, including the ones you've already built.",
-  "Everybody on a server needs Update 17."
+  "One code makes your PC and phone the same person, on servers too. Settings, then Play on my other devices.",
+  "Towns have a work board. Drag people's cards onto the work you want done.",
+  "Things you drop indoors stay on the floor, and ones that had sunk under it come back up.",
+  "The card for the tool in your hand fades after a few seconds.",
+  "F11 or Alt+Enter goes fullscreen.",
+  "Everybody on a server needs Update 18."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.17.0/AshAndBell-0.17.0-Windows.zip",
-  "size": 439536725,
-  "sha256": "8c87f99d8078063aa3a2744b45721db5ec73923a7e3e39ab05118c3ae67f2224"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.18.0/AshAndBell-0.18.0-Windows.zip",
+  "size": 439765062,
+  "sha256": "ae6eaa6a46b1b8f0ededebc8da502e44f3b4b6e44e4b2d11cc43f897fe026d10"
  },
  "files": [
   {
@@ -32,8 +32,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 360982544,
-   "sha256": "0d6e0732233b975bad5b5b64e116f5499ecf2e23ee2c721f481cd859089ca935"
+   "size": 361216636,
+   "sha256": "42f89bba5822197b8da98dc94a26c63dfa02294a1c71a0b467062899d61c837b"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
@@ -52,12 +52,12 @@
   },
   {
    "path": "README.txt",
-   "size": 11901,
-   "sha256": "498634334bdb62a2ee94e64e19c3f5ce564f2d3fe14f91f8dd71314a996b5659"
+   "size": 12374,
+   "sha256": "0327ed156f44bafc714a0d3a28603f892c3b7969236547399fb17693d54eb0ec"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.17.0/AshAndBellLauncher.exe",
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.18.0/AshAndBellLauncher.exe",
   "size": 1117184,
   "sha256": "3345ce8b2aa0cf924c9c202311be0f8c59ce1091edd91798f440d5e97a51a57a"
  }

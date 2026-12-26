@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-18",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "One you on PC and phone, and a work board for towns",
+      "text": "One code makes your PC and phone the same person, on servers too. In your town, drag people's cards onto the work you want done. Dropped things stay on the floor now, and F11 goes fullscreen. Everybody on a server needs this update.",
+      "url": "changelog.html#update-18"
+    },
+    {
       "id": "update-17",
       "date": "2026-12-26",
       "kind": "Update",
@@ -210,5 +218,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.17.0"
+  "latest": "0.18.0"
 }
