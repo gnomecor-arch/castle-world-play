@@ -1,23 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 22,
- "version": "0.16.0",
- "label": "Update 16",
- "net": "16",
+ "number": 23,
+ "version": "0.17.0",
+ "label": "Update 17",
+ "net": "17",
  "exe": "AshAndBell.exe",
  "published": "2026-12-26",
  "notes": [
-  "Pick locks by hand. Move the pick with the mouse, a stick or your finger, then turn the lock. Force it and the pick snaps.",
-  "The easel has three brush sizes, fill, undo and finer paintings. Your old paintings still open.",
-  "Animals leave proper skeletons, and signs, easels, picture frames and wall mounts have new models.",
-  "Cave entrances sit in the hillside, with no trees or rocks in the way.",
-  "The phone and browser version uses less memory and is a smaller download.",
-  "Everybody on a server needs Update 16."
+  "Forge at your own anvil. Hammer the bright part, reheat it in the coals, then quench it in the bucket.",
+  "Turn the spit yourself. Stop, and the side facing the fire burns.",
+  "Fish run and fight now. Lean the rod against them and reel while they rest. Phones can finally reel.",
+  "Haggle over a price before you buy. Push too far and you pay more until morning.",
+  "Every anvil has its own coals, bellows and water bucket, including the ones you've already built.",
+  "Everybody on a server needs Update 17."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.16.0/AshAndBell-0.16.0-Windows.zip",
-  "size": 437332881,
-  "sha256": "0bef4ddf26636417b609d92d66f387291221dda6b24102d68017844e705a85f4"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.17.0/AshAndBell-0.17.0-Windows.zip",
+  "size": 439536725,
+  "sha256": "8c87f99d8078063aa3a2744b45721db5ec73923a7e3e39ab05118c3ae67f2224"
  },
  "files": [
   {
@@ -32,8 +32,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 358748052,
-   "sha256": "282009f2cc3898f04fa66a4028789c72fe26a9280c0f6dd05832dd772feba736"
+   "size": 360982544,
+   "sha256": "0d6e0732233b975bad5b5b64e116f5499ecf2e23ee2c721f481cd859089ca935"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
@@ -52,12 +52,12 @@
   },
   {
    "path": "README.txt",
-   "size": 11439,
-   "sha256": "91516dabcc5c0f2071a37f7e5f3d6dc7d29178130aeed9e780b3d7fc3d3a1934"
+   "size": 11901,
+   "sha256": "498634334bdb62a2ee94e64e19c3f5ce564f2d3fe14f91f8dd71314a996b5659"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.16.0/AshAndBellLauncher.exe",
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.17.0/AshAndBellLauncher.exe",
   "size": 1117184,
   "sha256": "3345ce8b2aa0cf924c9c202311be0f8c59ce1091edd91798f440d5e97a51a57a"
  }

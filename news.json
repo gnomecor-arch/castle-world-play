@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-17",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "Forge, cook, fish and haggle by hand",
+      "text": "Hammer a blade out at your own anvil and quench it in the bucket. Turn the spit yourself, lean the rod against a running fish, and talk a trader down before you buy. Phones can reel in fish now. Everybody on a server needs this update.",
+      "url": "changelog.html#update-17"
+    },
+    {
       "id": "update-16",
       "date": "2026-12-26",
       "kind": "Update",
@@ -202,5 +210,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.16.0"
+  "latest": "0.17.0"
 }
