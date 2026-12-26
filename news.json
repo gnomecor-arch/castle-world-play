@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-16",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "Pick locks by hand, and a lighter phone version",
+      "text": "Move the pick with the mouse, a stick or your finger, then turn the lock. Force it and the pick snaps. The easel has better brushes, animals leave real skeletons, and the phone and browser version uses less memory. Everybody on a server needs this update.",
+      "url": "changelog.html#update-16"
+    },
+    {
       "id": "update-15",
       "date": "2026-12-25",
       "kind": "Update",
@@ -194,5 +202,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.15.0"
+  "latest": "0.16.0"
 }

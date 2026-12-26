@@ -1,18 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 21,
- "version": "0.15.2",
- "label": "Update 15.2",
- "net": "15",
+ "number": 22,
+ "version": "0.16.0",
+ "label": "Update 16",
+ "net": "16",
  "exe": "AshAndBell.exe",
- "published": "2026-12-25",
+ "published": "2026-12-26",
  "notes": [
-  "Fix joining by the Playit hostname on Windows. Enter stalling-sled.tun.ply.gg:42090. Co-op protocol 15."
+  "Pick locks by hand. Move the pick with the mouse, a stick or your finger, then turn the lock. Force it and the pick snaps.",
+  "The easel has three brush sizes, fill, undo and finer paintings. Your old paintings still open.",
+  "Animals leave proper skeletons, and signs, easels, picture frames and wall mounts have new models.",
+  "Cave entrances sit in the hillside, with no trees or rocks in the way.",
+  "The phone and browser version uses less memory and is a smaller download.",
+  "Everybody on a server needs Update 16."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.2/AshAndBell-0.15.2-Windows.zip",
-  "size": 433545755,
-  "sha256": "b6f8e5d1e73185e89673077c3f99923467839fbbf896c56545e5751acb9e2d40"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.16.0/AshAndBell-0.16.0-Windows.zip",
+  "size": 437332881,
+  "sha256": "0bef4ddf26636417b609d92d66f387291221dda6b24102d68017844e705a85f4"
  },
  "files": [
   {
@@ -27,8 +32,8 @@
   },
   {
    "path": "AshAndBell.pck",
-   "size": 354871928,
-   "sha256": "4a17a46509ae17da157d0752acbbc4cdb48a908b2fe1664ae39ba10e9e5b08cb"
+   "size": 358748052,
+   "sha256": "282009f2cc3898f04fa66a4028789c72fe26a9280c0f6dd05832dd772feba736"
   },
   {
    "path": "Font licence - Alegreya Sans.txt",
@@ -47,12 +52,12 @@
   },
   {
    "path": "README.txt",
-   "size": 7915,
-   "sha256": "bc4b02b0e5cca726db1ff31393901e73e4cfb61f1bb7050d2433c902c406827c"
+   "size": 11439,
+   "sha256": "91516dabcc5c0f2071a37f7e5f3d6dc7d29178130aeed9e780b3d7fc3d3a1934"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.15.1/AshAndBellLauncher.exe",
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.16.0/AshAndBellLauncher.exe",
   "size": 1117184,
   "sha256": "3345ce8b2aa0cf924c9c202311be0f8c59ce1091edd91798f440d5e97a51a57a"
  }
