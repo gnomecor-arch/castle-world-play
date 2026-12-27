@@ -1,40 +1,30 @@
 {
  "app": "ash-and-bell",
- "number": 24,
- "version": "0.18.0",
- "label": "Update 18",
- "net": "18",
- "exe": "AshAndBell.exe",
- "published": "2026-12-26",
+ "number": 25,
+ "version": "0.19.0",
+ "label": "Update 19",
+ "net": "19",
+ "exe": "Harrowmarch.exe",
+ "published": "2026-12-27",
  "notes": [
-  "One code makes your PC and phone the same person, on servers too. Settings, then Play on my other devices.",
-  "Towns have a work board. Drag people's cards onto the work you want done.",
-  "Things you drop indoors stay on the floor, and ones that had sunk under it come back up.",
-  "The card for the tool in your hand fades after a few seconds.",
-  "F11 or Alt+Enter goes fullscreen.",
-  "Everybody on a server needs Update 18."
+  "Ash & Bell is now called Harrowmarch. Another game was already using a name very close to the old one. Your saves, characters, towns and servers carry on.",
+  "On a server, leaving in the open no longer makes you vanish. You fall asleep where you stood, and anyone can go through your pack. The Hold, towns and your own house are safe, and the menu tells you which you're in before you go.",
+  "The sea and lakes have real waves. Water is dark where it's deep, and it foams along the shore and where a wave breaks.",
+  "You can build a raft. It floats on the waves, leans when people crowd one side, and carries your friends. One of you sculls from the back, and it stays put at anchor.",
+  "Clouds. They drift by day, thicken under the blight and pass over the stars.",
+  "Walls, roofs, rams, trebuchets and the Great Gate break into their own planks and stones, and fly away from whatever hit them.",
+  "Feet stand on the ground, on hills and on every step of a staircase.",
+  "Banners and the hangings on town halls move in the wind.",
+  "People don't hand you a long list any more. A talk has a few choices at a time, with trades and questions a step behind. There are 89 new things to ask the people of the Hold.",
+  "Harrowmarch has a logo: a castle tower that's also a bell. The title uses the lettering from the website.",
+  "Everybody in a shared world needs this update."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.18.0/AshAndBell-0.18.0-Windows.zip",
-  "size": 439765062,
-  "sha256": "ae6eaa6a46b1b8f0ededebc8da502e44f3b4b6e44e4b2d11cc43f897fe026d10"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.19.0/Harrowmarch-0.19.0-Windows.zip",
+  "size": 441228085,
+  "sha256": "d72986b86379e6bb53c3c523e2de5e414592d4e55f2bfa7c90848002d880722a"
  },
  "files": [
-  {
-   "path": "Ash and Bell Server.cmd",
-   "size": 144,
-   "sha256": "401733fbbb3dcec41442ece6b324afa4e82d9034f05c0e5069dc70f0763bf424"
-  },
-  {
-   "path": "AshAndBell.exe",
-   "size": 180858888,
-   "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424"
-  },
-  {
-   "path": "AshAndBell.pck",
-   "size": 361216636,
-   "sha256": "42f89bba5822197b8da98dc94a26c63dfa02294a1c71a0b467062899d61c837b"
-  },
   {
    "path": "Font licence - Alegreya Sans.txt",
    "size": 4405,
@@ -46,19 +36,39 @@
    "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
   },
   {
+   "path": "Font licence - Jacquard 24.txt",
+   "size": 4488,
+   "sha256": "93180922c0041bb51853b331e886aa88ed1edc536ec7d742270c2217ea747a85"
+  },
+  {
    "path": "GODOT_LICENSE.txt",
    "size": 1243,
    "sha256": "597a98154c154a73f5fffc6a49ebe5981d6805dff538d5207fc3e88b40509e7d"
   },
   {
+   "path": "Harrowmarch Server.cmd",
+   "size": 145,
+   "sha256": "51c1928a0a9c1ad13bc5c887218cf7226bdb720442b75b44b97ca370fff629c1"
+  },
+  {
+   "path": "Harrowmarch.exe",
+   "size": 180723200,
+   "sha256": "31b39260759fc34f894f5aea29bfd934589b90a11ec6af67353d0b55f55c4af4"
+  },
+  {
+   "path": "Harrowmarch.pck",
+   "size": 362787348,
+   "sha256": "e95463aaacaa6df80aac98e35cacd7aec2959020ac01d7bc4288a4607487a3db"
+  },
+  {
    "path": "README.txt",
-   "size": 12374,
-   "sha256": "0327ed156f44bafc714a0d3a28603f892c3b7969236547399fb17693d54eb0ec"
+   "size": 13934,
+   "sha256": "1c47d5c12adf20e59b0c13e5d7b5ff4e8ad289fac6b20a46cd392470c23d9a71"
   }
  ],
  "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.18.0/AshAndBellLauncher.exe",
-  "size": 1117184,
-  "sha256": "3345ce8b2aa0cf924c9c202311be0f8c59ce1091edd91798f440d5e97a51a57a"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.19.0/HarrowmarchLauncher.exe",
+  "size": 1157120,
+  "sha256": "f3391d1af321ce72369b94b0fed188755dc510bf1ff229874f140fd7b7a93450"
  }
 }

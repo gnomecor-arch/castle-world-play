@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-19",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "Rafts, real waves and a new name",
+      "text": "Ash & Bell is called Harrowmarch now. Build a raft and take it out on real waves, knock walls down plank by plank, and mind where you leave a server: out in the open, your body stays behind asleep. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-19"
+    },
+    {
       "id": "update-18",
       "date": "2026-12-26",
       "kind": "Update",
@@ -218,5 +226,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.18.0"
+  "latest": "0.19.0"
 }
