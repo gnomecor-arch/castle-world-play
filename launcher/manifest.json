@@ -1,6 +1,6 @@
 {
  "app": "ash-and-bell",
- "number": 25,
+ "number": 26,
  "version": "0.19.0",
  "label": "Update 19",
  "net": "19",
@@ -66,9 +66,5 @@
    "sha256": "1c47d5c12adf20e59b0c13e5d7b5ff4e8ad289fac6b20a46cd392470c23d9a71"
   }
  ],
- "launcher": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.19.0/HarrowmarchLauncher.exe",
-  "size": 1157120,
-  "sha256": "f3391d1af321ce72369b94b0fed188755dc510bf1ff229874f140fd7b7a93450"
- }
+ "launcherVersion": "1.1.0"
 }
