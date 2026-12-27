@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-21",
+      "date": "2026-12-27",
+      "kind": "Update",
+      "title": "The Ash Mother speaks",
+      "text": "She has a voice now, she gets up out of a pile of ash, and the ash blows around you for the whole fight. Knocking on her door is a proper knock too, and friends can see it. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-21"
+    },
+    {
       "id": "update-20",
       "date": "2026-12-27",
       "kind": "Update",
@@ -242,5 +250,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.20.0"
+  "latest": "0.21.0"
 }

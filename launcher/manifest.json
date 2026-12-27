@@ -1,29 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 28,
- "version": "0.20.0",
- "label": "Update 20",
- "net": "20",
+ "number": 29,
+ "version": "0.21.0",
+ "label": "Update 21",
+ "net": "21",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-27",
  "notes": [
-  "The first big boss. Some nights there's a light on in a house in the square at Harrow. Knock, and you meet the Ash Mother. The fight has three phases and two ways to finish it. You can go alone or with friends, pull each other up when someone falls, and everybody gets a chest of their own.",
-  "She has eight things to win, among them a sword that heats up, a mace made from a chimney and a shield that used to be her door.",
-  "Crownhallow, the capital, stands south of the valley. Walk there through the new pass. It has a castle on the hill, poor and rich streets, shops and inns you can go into, army yards, an arena, farms and a hermit's tower.",
-  "30 new decorations to build, including fountains, statues, gazebos, rose arches, lantern posts and market carts. They're on two new pages of the build wheel. Some are out in the older towns too.",
-  "Pots and planters. Fill them, plant them and paint them. There are three new flowers, and clay to dig.",
-  "Enemies in a group surround you, take turns, and back off when one of them goes down. Some dodge.",
-  "You can kill quietly from behind, and the camera moves in for it. A bandit who dies that way no longer warns the others.",
-  "Friends can see what you're doing: smithing, sawing, cooking, lockpicking, haggling, painting, reading, throwing a spear or parrying.",
-  "The story is read aloud, 544 lines of it, each person in their own voice. Turn the page and it stops.",
-  "The Watch breaks up beatings, whoever started them. Once you've served your time in jail, you're square. Townsfolk who die come back after four minutes.",
-  "Brushes, mugs and pipes sit in the hand properly. There's a gable piece that closes the gap above a sloped roof.",
-  "Everybody in a shared world needs Update 20."
+  "The Ash Mother talks. She has 12 new lines, starting with who's that at my door.",
+  "She gets up out of a pile of ash in the middle of the square, one hand first, then the other.",
+  "Ash pours off her and blows around the square for the whole fight. Her puffs of ash no longer flash black.",
+  "Knocking on her door is a real knock, and friends see you do it. They used to see you swing a sword.",
+  "Everybody in a shared world needs Update 21."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.20.0/Harrowmarch-0.20.0-Windows.zip",
-  "size": 516856175,
-  "sha256": "4035a9f2611b49228f7166b1ac301cd3a8d5bc38e7bc612f7c8367b7051e057c"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.21.0/Harrowmarch-0.21.0-Windows.zip",
+  "size": 517270598,
+  "sha256": "68de08eaeee276e57890e20ad4b82305e7e78c2acb1e8e6ced83b9748833ca12"
  },
  "files": [
   {
@@ -58,13 +51,13 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 440068204,
-   "sha256": "c42aebd26f058cfac97d8daee28632a3a2e0c0934cc1a2908ace1c19f2e566c4"
+   "size": 440503192,
+   "sha256": "37f7c5fcac1f0fa6d415af10acc25e0bfd4751b8309ac54b8c4b327514f345df"
   },
   {
    "path": "README.txt",
-   "size": 15686,
-   "sha256": "56b67be9ec35fb7a1d69519f067404f3fd93df6a0f48945ad1ac12bee6ef054d"
+   "size": 16094,
+   "sha256": "179ce6b23dcb7a9418fc840cb4cc61f9772a5bb18098eb6f4176b3a21fa71731"
   }
  ],
  "launcherVersion": "1.1.0"
