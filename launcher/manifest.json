@@ -1,21 +1,29 @@
 {
  "app": "ash-and-bell",
- "number": 27,
- "version": "0.19.1",
- "label": "Update 19.1",
- "net": "19",
+ "number": 28,
+ "version": "0.20.0",
+ "label": "Update 20",
+ "net": "20",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-27",
  "notes": [
-  "Joining a server works again if your game remembered an old address.",
-  "If a world does not arrive in 14 seconds, the game tries the other way in by itself.",
-  "The list of open servers keeps asking until it answers.",
-  "Update 19 and 19.1 can play together."
+  "The first big boss. Some nights there's a light on in a house in the square at Harrow. Knock, and you meet the Ash Mother. The fight has three phases and two ways to finish it. You can go alone or with friends, pull each other up when someone falls, and everybody gets a chest of their own.",
+  "She has eight things to win, among them a sword that heats up, a mace made from a chimney and a shield that used to be her door.",
+  "Crownhallow, the capital, stands south of the valley. Walk there through the new pass. It has a castle on the hill, poor and rich streets, shops and inns you can go into, army yards, an arena, farms and a hermit's tower.",
+  "30 new decorations to build, including fountains, statues, gazebos, rose arches, lantern posts and market carts. They're on two new pages of the build wheel. Some are out in the older towns too.",
+  "Pots and planters. Fill them, plant them and paint them. There are three new flowers, and clay to dig.",
+  "Enemies in a group surround you, take turns, and back off when one of them goes down. Some dodge.",
+  "You can kill quietly from behind, and the camera moves in for it. A bandit who dies that way no longer warns the others.",
+  "Friends can see what you're doing: smithing, sawing, cooking, lockpicking, haggling, painting, reading, throwing a spear or parrying.",
+  "The story is read aloud, 544 lines of it, each person in their own voice. Turn the page and it stops.",
+  "The Watch breaks up beatings, whoever started them. Once you've served your time in jail, you're square. Townsfolk who die come back after four minutes.",
+  "Brushes, mugs and pipes sit in the hand properly. There's a gable piece that closes the gap above a sloped roof.",
+  "Everybody in a shared world needs Update 20."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.19.1/Harrowmarch-0.19.1-Windows.zip",
-  "size": 441229422,
-  "sha256": "af22ef4b1e009bd826c907e2efe5b9dcdaad2bf38cc457fa52b32373f7446eca"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.20.0/Harrowmarch-0.20.0-Windows.zip",
+  "size": 516856175,
+  "sha256": "4035a9f2611b49228f7166b1ac301cd3a8d5bc38e7bc612f7c8367b7051e057c"
  },
  "files": [
   {
@@ -50,13 +58,13 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 362788628,
-   "sha256": "99c4a0f815cc19ec4729265b4dd3f6f67390aa536cbeee81c08ad8e94bb6c497"
+   "size": 440068204,
+   "sha256": "c42aebd26f058cfac97d8daee28632a3a2e0c0934cc1a2908ace1c19f2e566c4"
   },
   {
    "path": "README.txt",
-   "size": 13934,
-   "sha256": "1c47d5c12adf20e59b0c13e5d7b5ff4e8ad289fac6b20a46cd392470c23d9a71"
+   "size": 15686,
+   "sha256": "56b67be9ec35fb7a1d69519f067404f3fd93df6a0f48945ad1ac12bee6ef054d"
   }
  ],
  "launcherVersion": "1.1.0"

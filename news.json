@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-20",
+      "date": "2026-12-27",
+      "kind": "Update",
+      "title": "The Ash Mother and the capital city",
+      "text": "Knock on the lit door in Harrow, alone or with friends, and fight the first big boss. South of the valley there's a whole capital to walk into, with shops, inns, an arena and a castle. There are 30 new decorations to build. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-20"
+    },
+    {
       "id": "update-19-1",
       "date": "2026-12-27",
       "kind": "Update",
@@ -234,5 +242,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.19.1"
+  "latest": "0.20.0"
 }
