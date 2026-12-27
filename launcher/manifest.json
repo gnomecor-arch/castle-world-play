@@ -1,28 +1,21 @@
 {
  "app": "ash-and-bell",
- "number": 26,
- "version": "0.19.0",
- "label": "Update 19",
+ "number": 27,
+ "version": "0.19.1",
+ "label": "Update 19.1",
  "net": "19",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-27",
  "notes": [
-  "Ash & Bell is now called Harrowmarch. Another game was already using a name very close to the old one. Your saves, characters, towns and servers carry on.",
-  "On a server, leaving in the open no longer makes you vanish. You fall asleep where you stood, and anyone can go through your pack. The Hold, towns and your own house are safe, and the menu tells you which you're in before you go.",
-  "The sea and lakes have real waves. Water is dark where it's deep, and it foams along the shore and where a wave breaks.",
-  "You can build a raft. It floats on the waves, leans when people crowd one side, and carries your friends. One of you sculls from the back, and it stays put at anchor.",
-  "Clouds. They drift by day, thicken under the blight and pass over the stars.",
-  "Walls, roofs, rams, trebuchets and the Great Gate break into their own planks and stones, and fly away from whatever hit them.",
-  "Feet stand on the ground, on hills and on every step of a staircase.",
-  "Banners and the hangings on town halls move in the wind.",
-  "People don't hand you a long list any more. A talk has a few choices at a time, with trades and questions a step behind. There are 89 new things to ask the people of the Hold.",
-  "Harrowmarch has a logo: a castle tower that's also a bell. The title uses the lettering from the website.",
-  "Everybody in a shared world needs this update."
+  "Joining a server works again if your game remembered an old address.",
+  "If a world does not arrive in 14 seconds, the game tries the other way in by itself.",
+  "The list of open servers keeps asking until it answers.",
+  "Update 19 and 19.1 can play together."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.19.0/Harrowmarch-0.19.0-Windows.zip",
-  "size": 441228085,
-  "sha256": "d72986b86379e6bb53c3c523e2de5e414592d4e55f2bfa7c90848002d880722a"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.19.1/Harrowmarch-0.19.1-Windows.zip",
+  "size": 441229422,
+  "sha256": "af22ef4b1e009bd826c907e2efe5b9dcdaad2bf38cc457fa52b32373f7446eca"
  },
  "files": [
   {
@@ -57,8 +50,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 362787348,
-   "sha256": "e95463aaacaa6df80aac98e35cacd7aec2959020ac01d7bc4288a4607487a3db"
+   "size": 362788628,
+   "sha256": "99c4a0f815cc19ec4729265b4dd3f6f67390aa536cbeee81c08ad8e94bb6c497"
   },
   {
    "path": "README.txt",

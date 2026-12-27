@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-19-1",
+      "date": "2026-12-27",
+      "kind": "Update",
+      "title": "Joining a server, fixed",
+      "text": "If your game said the host had closed the world when they had not, this is the fix. It now takes the road that works, and tries the other one by itself if a world does not arrive.",
+      "url": "changelog.html#update-19-1"
+    },
+    {
       "id": "update-19",
       "date": "2026-12-26",
       "kind": "Update",
@@ -226,5 +234,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.19.0"
+  "latest": "0.19.1"
 }
