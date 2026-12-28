@@ -1,6 +1,6 @@
 {
  "app": "ash-and-bell",
- "number": 30,
+ "number": 31,
  "version": "0.22.0",
  "label": "Update 22",
  "net": "22",
@@ -65,5 +65,5 @@
    "sha256": "95404233d0c81c7882d76cba5cdefe0f2c6ce317021e443bdeed761a7f775400"
   }
  ],
- "launcherVersion": "1.1.0"
+ "launcherVersion": "1.2.0"
 }
