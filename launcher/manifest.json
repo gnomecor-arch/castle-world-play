@@ -1,22 +1,27 @@
 {
  "app": "ash-and-bell",
- "number": 29,
- "version": "0.21.0",
- "label": "Update 21",
- "net": "21",
+ "number": 30,
+ "version": "0.22.0",
+ "label": "Update 22",
+ "net": "22",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-27",
  "notes": [
-  "The Ash Mother talks. She has 12 new lines, starting with who's that at my door.",
-  "She gets up out of a pile of ash in the middle of the square, one hand first, then the other.",
-  "Ash pours off her and blows around the square for the whole fight. Her puffs of ash no longer flash black.",
-  "Knocking on her door is a real knock, and friends see you do it. They used to see you swing a sword.",
-  "Everybody in a shared world needs Update 21."
+  "The bell tower in the Ash Mother's square catches fire. Chop through its legs and drop it on her.",
+  "She catches it and holds it over her windows for as long as she can. Then it breaks across her back and she goes down with it.",
+  "The camera steps back when she gets up, when the fire comes back and when the tower falls. You can turn that off in the options.",
+  "Her steps are heavier, dust comes off her roof when she walks, and she turns her head to follow you.",
+  "Four new lines for her, and new sounds for the tower.",
+  "Loud moments no longer crackle, and blowing ash looks like ash instead of white sticks.",
+  "Pieces of a broken wall no longer drop through the ground.",
+  "If you lose the server, the game stops and tells you. Before, you could go on building in a copy that nobody else could see.",
+  "The game keeps the last ten copies of your online character.",
+  "Everybody in a shared world needs Update 22."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.21.0/Harrowmarch-0.21.0-Windows.zip",
-  "size": 517270598,
-  "sha256": "68de08eaeee276e57890e20ad4b82305e7e78c2acb1e8e6ced83b9748833ca12"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.22.0/Harrowmarch-0.22.0-Windows.zip",
+  "size": 517680764,
+  "sha256": "ac9d14701b544c1789743278f9471b5d5279bcab97261a5bcfb8369bda462e08"
  },
  "files": [
   {
@@ -51,13 +56,13 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 440503192,
-   "sha256": "37f7c5fcac1f0fa6d415af10acc25e0bfd4751b8309ac54b8c4b327514f345df"
+   "size": 440925552,
+   "sha256": "a3f9c910206ed63ef2cd15c247f8ade73c34cc4b288f51c9949bce2d069369d9"
   },
   {
    "path": "README.txt",
-   "size": 16094,
-   "sha256": "179ce6b23dcb7a9418fc840cb4cc61f9772a5bb18098eb6f4176b3a21fa71731"
+   "size": 16784,
+   "sha256": "95404233d0c81c7882d76cba5cdefe0f2c6ce317021e443bdeed761a7f775400"
   }
  ],
  "launcherVersion": "1.1.0"

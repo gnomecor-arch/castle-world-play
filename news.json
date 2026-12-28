@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-22",
+      "date": "2026-12-28",
+      "kind": "Update",
+      "title": "Drop the bell tower on her",
+      "text": "Halfway through the Ash Mother fight the bell tower catches fire. Chop its legs out and it comes down on her. She tries to hold it up. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-22"
+    },
+    {
       "id": "update-21",
       "date": "2026-12-27",
       "kind": "Update",
@@ -250,5 +258,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.21.0"
+  "latest": "0.22.0"
 }
