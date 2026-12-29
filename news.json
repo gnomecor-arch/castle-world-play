@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-24",
+      "date": "2026-12-29",
+      "kind": "Update",
+      "title": "Room for a crowd",
+      "text": "Shared worlds hold far more people, big towns run smoother, and lamps on phones no longer pop on and off. The main menu tells you who you are online. VR players get their third arm taken away. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-24"
+    },
+    {
       "id": "update-23",
       "date": "2026-12-28",
       "kind": "Update",
@@ -266,5 +274,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.23.0"
+  "latest": "0.24.0"
 }

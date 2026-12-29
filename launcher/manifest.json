@@ -1,32 +1,26 @@
 {
  "app": "ash-and-bell",
- "number": 32,
- "version": "0.23.0",
- "label": "Update 23",
- "net": "23",
+ "number": 33,
+ "version": "0.24.0",
+ "label": "Update 24",
+ "net": "24",
  "exe": "Harrowmarch.exe",
- "published": "2026-12-28",
+ "published": "2026-12-29",
  "notes": [
-  "The biggest update so far",
-  "Dragons: climb the Skarn, steal an egg, raise it, ride it",
-  "Horses in five breeds, with coats, armour, brushing, shoeing and foals",
-  "Townspeople have families, friends and feuds, and build houses of their own",
-  "An arena in the capital: free-for-all, duels and jousting. Guards can drag you to jail",
-  "Six factions to join, and swindlers in the street to catch, or to learn from",
-  "Wars between players' towns, if both rulers agree, and guards for your watchtowers",
-  "Play the lute, fiddle, flute, harp and drum, or sing. Write your own tunes and friends hear them",
-  "Parties of up to six",
-  "What you drop now tumbles, rolls, floats or sinks, and friends can see it. Hold X to throw",
-  "Somewhere there is a cellar with a red lamp over the door. Somewhere else there is a cave with heads on poles",
-  "City walls, porches, domes, 38 more things to build, colours, and houses you can move whole",
-  "A new title screen and a new pause screen",
-  "VR, first version, for headsets joined to a PC",
-  "Everybody in a shared world needs this one"
+  "Shared worlds hold far more people. A test server took a hundred at once, up from about eighty at a crawl. They were pretend players who only walk about, so tell us how it goes with real ones.",
+  "Big towns run smoother, on phones most of all. Farms, townsfolk, animals and birds no longer do all their thinking in the same moment.",
+  "On phones, lamps fade in and out as you walk past instead of popping on and off.",
+  "The main menu says who you are in your own world and who you are online. They are two different characters, and it only ever showed one.",
+  "If you rule a town you can give people work from anywhere. The person no longer has to be standing next to you.",
+  "In VR the building plan has your own two hands on it, and no third one.",
+  "In VR the view stays sharp and stays over your head when a world loads.",
+  "Fixed: the picture could flash in a headset after joining a server or linking a device.",
+  "Everybody in a shared world needs Update 24."
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.23.0/Harrowmarch-0.23.0-Windows.zip",
-  "size": 607383718,
-  "sha256": "ba98bc666ba4d7db034664976306ca473f3be6b299d50f4d5957063220a2bd5f"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.24.0/Harrowmarch-0.24.0-Windows.zip",
+  "size": 607405808,
+  "sha256": "03ede784153da22d88996ed7906abfb13901881054af6930254c6c3857f9f744"
  },
  "files": [
   {
@@ -61,8 +55,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 532409656,
-   "sha256": "404bd9ba6d24b8ea2dfea64655688db157abd8ccb843bd3db8cdf1d107ee3264"
+   "size": 532432848,
+   "sha256": "bbcb1f23567597305ce62b1b71ececb8a4792d72ba5363bae512bc431d834f27"
   },
   {
    "path": "README.txt",
