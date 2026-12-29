@@ -1,27 +1,32 @@
 {
  "app": "ash-and-bell",
- "number": 31,
- "version": "0.22.0",
- "label": "Update 22",
- "net": "22",
+ "number": 32,
+ "version": "0.23.0",
+ "label": "Update 23",
+ "net": "23",
  "exe": "Harrowmarch.exe",
- "published": "2026-12-27",
+ "published": "2026-12-28",
  "notes": [
-  "The bell tower in the Ash Mother's square catches fire. Chop through its legs and drop it on her.",
-  "She catches it and holds it over her windows for as long as she can. Then it breaks across her back and she goes down with it.",
-  "The camera steps back when she gets up, when the fire comes back and when the tower falls. You can turn that off in the options.",
-  "Her steps are heavier, dust comes off her roof when she walks, and she turns her head to follow you.",
-  "Four new lines for her, and new sounds for the tower.",
-  "Loud moments no longer crackle, and blowing ash looks like ash instead of white sticks.",
-  "Pieces of a broken wall no longer drop through the ground.",
-  "If you lose the server, the game stops and tells you. Before, you could go on building in a copy that nobody else could see.",
-  "The game keeps the last ten copies of your online character.",
-  "Everybody in a shared world needs Update 22."
+  "The biggest update so far",
+  "Dragons: climb the Skarn, steal an egg, raise it, ride it",
+  "Horses in five breeds, with coats, armour, brushing, shoeing and foals",
+  "Townspeople have families, friends and feuds, and build houses of their own",
+  "An arena in the capital: free-for-all, duels and jousting. Guards can drag you to jail",
+  "Six factions to join, and swindlers in the street to catch, or to learn from",
+  "Wars between players' towns, if both rulers agree, and guards for your watchtowers",
+  "Play the lute, fiddle, flute, harp and drum, or sing. Write your own tunes and friends hear them",
+  "Parties of up to six",
+  "What you drop now tumbles, rolls, floats or sinks, and friends can see it. Hold X to throw",
+  "Somewhere there is a cellar with a red lamp over the door. Somewhere else there is a cave with heads on poles",
+  "City walls, porches, domes, 38 more things to build, colours, and houses you can move whole",
+  "A new title screen and a new pause screen",
+  "VR, first version, for headsets joined to a PC",
+  "Everybody in a shared world needs this one"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.22.0/Harrowmarch-0.22.0-Windows.zip",
-  "size": 517680764,
-  "sha256": "ac9d14701b544c1789743278f9471b5d5279bcab97261a5bcfb8369bda462e08"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.23.0/Harrowmarch-0.23.0-Windows.zip",
+  "size": 607383718,
+  "sha256": "ba98bc666ba4d7db034664976306ca473f3be6b299d50f4d5957063220a2bd5f"
  },
  "files": [
   {
@@ -56,13 +61,13 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 440925552,
-   "sha256": "a3f9c910206ed63ef2cd15c247f8ade73c34cc4b288f51c9949bce2d069369d9"
+   "size": 532409656,
+   "sha256": "404bd9ba6d24b8ea2dfea64655688db157abd8ccb843bd3db8cdf1d107ee3264"
   },
   {
    "path": "README.txt",
-   "size": 16784,
-   "sha256": "95404233d0c81c7882d76cba5cdefe0f2c6ce317021e443bdeed761a7f775400"
+   "size": 18462,
+   "sha256": "86d4e4092f1bc9f6bd27d1f30427b85abab4e27bb83918e92fd9da7b722b1355"
   }
  ],
  "launcherVersion": "1.2.0"
