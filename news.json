@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-26",
+      "date": "2026-12-30",
+      "kind": "Update",
+      "title": "A wood that lies to you, and a giant still at work",
+      "text": "The last two lands are open: the Underbough, where some of the lights are lying, and the Red Cut, where you'll want water. Ashcrown Hold has its roofs on, every village has something worth looking at, and there's a map you can print. Everybody in a shared world needs this update.",
+      "url": "update-26.html"
+    },
+    {
       "id": "update-25",
       "date": "2026-12-30",
       "kind": "Update",
@@ -282,5 +290,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.25.0"
+  "latest": "0.26.0"
 }

@@ -1,24 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 34,
- "version": "0.25.0",
- "label": "Update 25",
- "net": "25",
+ "number": 35,
+ "version": "0.26.0",
+ "label": "Update 26",
+ "net": "26",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-30",
  "notes": [
-  "Two new lands: the Drowned Coast, with a real tide, and snowy Highcold",
-  "Two new cities, Merrow and Windhover, and two big fights",
-  "Chapter 4 of the story: Who Opened the Door",
-  "People in your own town can die, and the others remember",
-  "Farming without the 48-plot limit: dig, sow, water and pick by the row",
-  "Whoever you marry at the town court really moves in now",
+  "The last two lands are open: the Red Cut and the Underbough",
+  "Two big fights that can be settled without one",
+  "Ashcrown Hold has its roofs on, and every village has a landmark",
+  "The walled city and Crownhallow have grown taller",
+  "A printed map of all seven lands, on the website",
   "Everybody in a shared world needs this update"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.25.0/Harrowmarch-0.25.0-Windows.zip",
-  "size": 608324726,
-  "sha256": "232874c9b6d59ca710e5ac7aa3ba1aab14c4950f61a5fc817c0ebae2fc72923c"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.26.0/Harrowmarch-0.26.0-Windows.zip",
+  "size": 608616971,
+  "sha256": "6190c850e60a8d82631258cf5ae71f1b7f8bb3a20dfc0bcb412e16c0e14be063"
  },
  "files": [
   {
@@ -53,8 +52,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 533361892,
-   "sha256": "765762fbbfc98a0a90c25cd5960006d2f867eed44d2831983a26f994af0277c8"
+   "size": 533666680,
+   "sha256": "841f13c14501a3ace817a59823cc4fc36f21670d59666f9d51a84ece7f40bd1c"
   },
   {
    "path": "README.txt",
