@@ -1,23 +1,19 @@
 {
  "app": "ash-and-bell",
- "number": 36,
- "version": "0.27.0",
- "label": "Update 27",
+ "number": 37,
+ "version": "0.27.1",
+ "label": "Update 27.1",
  "net": "27",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-30",
  "notes": [
-  "Brewers can have wheat: put it in at the brewhouse yourself, and what your farmers cut reaches them too",
-  "Everybody in chapter 4 and the new lands talks out loud now",
-  "The four big fights and the four new lands have their own songs and sounds",
-  "Moll Hackett in the refugee camp will mark places on your map",
-  "Signposts on every road out of the valley",
-  "Everybody in a shared world needs this update"
+  "Fixed: some of the people in your town could fail to turn up after a world was closed and opened again",
+  "Update 27 and 27.1 can play together"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.27.0/Harrowmarch-0.27.0-Windows.zip",
-  "size": 658089661,
-  "sha256": "ba8bc2bcbf2da537015ddb3453fcc7f33d561806c0bcd607da927d6181329e2f"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.27.1/Harrowmarch-0.27.1-Windows.zip",
+  "size": 658089701,
+  "sha256": "f447d397c0979cab43ede9c0396b7e9e22b6dc828cd5719d7d1e7fbae23bcb63"
  },
  "files": [
   {
@@ -52,8 +48,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 584275140,
-   "sha256": "2bf4f28a5115594dd67cb68cf5c20255f32c558681efe6b861951ada30daadd8"
+   "size": 584275108,
+   "sha256": "ebd6cf593a3b9ee3dcd1a8c0dc9ee48250d3ee1b525899fee5ae7509e5a5ec7d"
   },
   {
    "path": "README.txt",
