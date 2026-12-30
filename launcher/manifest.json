@@ -1,23 +1,23 @@
 {
  "app": "ash-and-bell",
- "number": 35,
- "version": "0.26.0",
- "label": "Update 26",
- "net": "26",
+ "number": 36,
+ "version": "0.27.0",
+ "label": "Update 27",
+ "net": "27",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-30",
  "notes": [
-  "The last two lands are open: the Red Cut and the Underbough",
-  "Two big fights that can be settled without one",
-  "Ashcrown Hold has its roofs on, and every village has a landmark",
-  "The walled city and Crownhallow have grown taller",
-  "A printed map of all seven lands, on the website",
+  "Brewers can have wheat: put it in at the brewhouse yourself, and what your farmers cut reaches them too",
+  "Everybody in chapter 4 and the new lands talks out loud now",
+  "The four big fights and the four new lands have their own songs and sounds",
+  "Moll Hackett in the refugee camp will mark places on your map",
+  "Signposts on every road out of the valley",
   "Everybody in a shared world needs this update"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.26.0/Harrowmarch-0.26.0-Windows.zip",
-  "size": 608616971,
-  "sha256": "6190c850e60a8d82631258cf5ae71f1b7f8bb3a20dfc0bcb412e16c0e14be063"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.27.0/Harrowmarch-0.27.0-Windows.zip",
+  "size": 658089661,
+  "sha256": "ba8bc2bcbf2da537015ddb3453fcc7f33d561806c0bcd607da927d6181329e2f"
  },
  "files": [
   {
@@ -52,8 +52,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 533666680,
-   "sha256": "841f13c14501a3ace817a59823cc4fc36f21670d59666f9d51a84ece7f40bd1c"
+   "size": 584275140,
+   "sha256": "2bf4f28a5115594dd67cb68cf5c20255f32c558681efe6b861951ada30daadd8"
   },
   {
    "path": "README.txt",

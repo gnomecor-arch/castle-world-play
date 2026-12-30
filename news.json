@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-27",
+      "date": "2026-12-30",
+      "kind": "Update",
+      "title": "Everybody found their voice",
+      "text": "The people in the new lands talk out loud now, and so does everybody in chapter 4. The four new lands and their four big fights have their own songs and sounds. You can carry wheat into your brewhouse yourself. There are signs on the roads out of the valley, and a carter who'll mark your map. Everybody in a shared world needs this update.",
+      "url": "update-27.html"
+    },
+    {
       "id": "update-26",
       "date": "2026-12-30",
       "kind": "Update",
@@ -290,5 +298,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.26.0"
+  "latest": "0.27.0"
 }
