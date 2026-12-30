@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-27-2",
+      "date": "2026-12-30",
+      "kind": "Update",
+      "title": "Logs, plaster, tiles and thatch",
+      "text": "Wooden walls come in six kinds now, and so do roofs. Press T while you're placing one, or with the hammer on one that's already up. People in big towns have also stopped standing about in the middle all day.",
+      "url": "changelog.html#update-27-2"
+    },
+    {
       "id": "update-27",
       "date": "2026-12-30",
       "kind": "Update",
@@ -298,5 +306,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.27.1"
+  "latest": "0.27.2"
 }

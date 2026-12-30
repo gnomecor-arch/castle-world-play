@@ -1,19 +1,22 @@
 {
  "app": "ash-and-bell",
- "number": 37,
- "version": "0.27.1",
- "label": "Update 27.1",
+ "number": 38,
+ "version": "0.27.2",
+ "label": "Update 27.2",
  "net": "27",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-30",
  "notes": [
-  "Fixed: some of the people in your town could fail to turn up after a world was closed and opened again",
-  "Update 27 and 27.1 can play together"
+  "Six kinds of wooden wall: boarded, log, clapboard, half-timbered, herringbone and panelled. Press T while placing one. Doorways, windows and gables follow",
+  "Six kinds of roof: shingled, fish-scale, cedar shake, clay tile, thatched and blue slate. They go on wooden and stone roofs",
+  "Hold the hammer and press T to change a wall or roof that's already up, or Shift and T for the whole house. Phones have a LOOK button, and on a controller you hold left on the d-pad",
+  "Fixed: in a big town, most people stood about in the middle all day. They start near their work now, and a large watch walks more of the wall",
+  "Update 27, 27.1 and 27.2 can play together, but only 27.2 sees the new walls and roofs"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.27.1/Harrowmarch-0.27.1-Windows.zip",
-  "size": 658089701,
-  "sha256": "f447d397c0979cab43ede9c0396b7e9e22b6dc828cd5719d7d1e7fbae23bcb63"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.27.2/Harrowmarch-0.27.2-Windows.zip",
+  "size": 671138878,
+  "sha256": "9335850cfce2730d64c6868c871a46823124a46801f04a49897e98ff431d21df"
  },
  "files": [
   {
@@ -48,8 +51,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 584275108,
-   "sha256": "ebd6cf593a3b9ee3dcd1a8c0dc9ee48250d3ee1b525899fee5ae7509e5a5ec7d"
+   "size": 597443636,
+   "sha256": "7401f1f1a04051b4afafdf4cf15dca88bcf487e042c410021e51991c3fa78b2f"
   },
   {
    "path": "README.txt",
