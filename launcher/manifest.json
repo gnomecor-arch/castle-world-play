@@ -1,26 +1,24 @@
 {
  "app": "ash-and-bell",
- "number": 33,
- "version": "0.24.0",
- "label": "Update 24",
- "net": "24",
+ "number": 34,
+ "version": "0.25.0",
+ "label": "Update 25",
+ "net": "25",
  "exe": "Harrowmarch.exe",
- "published": "2026-12-29",
+ "published": "2026-12-30",
  "notes": [
-  "Shared worlds hold far more people. A test server took a hundred at once, up from about eighty at a crawl. They were pretend players who only walk about, so tell us how it goes with real ones.",
-  "Big towns run smoother, on phones most of all. Farms, townsfolk, animals and birds no longer do all their thinking in the same moment.",
-  "On phones, lamps fade in and out as you walk past instead of popping on and off.",
-  "The main menu says who you are in your own world and who you are online. They are two different characters, and it only ever showed one.",
-  "If you rule a town you can give people work from anywhere. The person no longer has to be standing next to you.",
-  "In VR the building plan has your own two hands on it, and no third one.",
-  "In VR the view stays sharp and stays over your head when a world loads.",
-  "Fixed: the picture could flash in a headset after joining a server or linking a device.",
-  "Everybody in a shared world needs Update 24."
+  "Two new lands: the Drowned Coast, with a real tide, and snowy Highcold",
+  "Two new cities, Merrow and Windhover, and two big fights",
+  "Chapter 4 of the story: Who Opened the Door",
+  "People in your own town can die, and the others remember",
+  "Farming without the 48-plot limit: dig, sow, water and pick by the row",
+  "Whoever you marry at the town court really moves in now",
+  "Everybody in a shared world needs this update"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.24.0/Harrowmarch-0.24.0-Windows.zip",
-  "size": 607405808,
-  "sha256": "03ede784153da22d88996ed7906abfb13901881054af6930254c6c3857f9f744"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.25.0/Harrowmarch-0.25.0-Windows.zip",
+  "size": 608324726,
+  "sha256": "232874c9b6d59ca710e5ac7aa3ba1aab14c4950f61a5fc817c0ebae2fc72923c"
  },
  "files": [
   {
@@ -55,8 +53,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 532432848,
-   "sha256": "bbcb1f23567597305ce62b1b71ececb8a4792d72ba5363bae512bc431d834f27"
+   "size": 533361892,
+   "sha256": "765762fbbfc98a0a90c25cd5960006d2f867eed44d2831983a26f994af0277c8"
   },
   {
    "path": "README.txt",

@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-25",
+      "date": "2026-12-30",
+      "kind": "Update",
+      "title": "The sea, the snow, and who opened the door",
+      "text": "Two new lands: a coast with a real tide and a harbour city, and a snow country with a town hung in a gorge. Chapter 4 of the story. People in your town can die, and are missed. Farms can be any size, and you can hoe, sow and pick a whole row at a time. Everybody in a shared world needs this update.",
+      "url": "update-25.html"
+    },
+    {
       "id": "update-24",
       "date": "2026-12-29",
       "kind": "Update",
@@ -274,5 +282,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.24.0"
+  "latest": "0.25.0"
 }
