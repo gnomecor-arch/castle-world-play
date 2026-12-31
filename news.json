@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-28",
+      "date": "2026-12-30",
+      "kind": "Update",
+      "title": "Restyle your whole house at once",
+      "text": "Change every wall, roof, floor and foundation in one go, or only the ones you pick. Floors come in six kinds now, and there's a railing for round ones. Big towns run faster too. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-28"
+    },
+    {
       "id": "update-27-2",
       "date": "2026-12-30",
       "kind": "Update",
@@ -306,5 +314,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.27.2"
+  "latest": "0.28.0"
 }

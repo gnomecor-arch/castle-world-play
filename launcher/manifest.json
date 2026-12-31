@@ -1,22 +1,26 @@
 {
  "app": "ash-and-bell",
- "number": 38,
- "version": "0.27.2",
- "label": "Update 27.2",
- "net": "27",
+ "number": 39,
+ "version": "0.28.0",
+ "label": "Update 28",
+ "net": "28",
  "exe": "Harrowmarch.exe",
  "published": "2026-12-30",
  "notes": [
-  "Six kinds of wooden wall: boarded, log, clapboard, half-timbered, herringbone and panelled. Press T while placing one. Doorways, windows and gables follow",
-  "Six kinds of roof: shingled, fish-scale, cedar shake, clay tile, thatched and blue slate. They go on wooden and stone roofs",
-  "Hold the hammer and press T to change a wall or roof that's already up, or Shift and T for the whole house. Phones have a LOOK button, and on a controller you hold left on the d-pad",
-  "Fixed: in a big town, most people stood about in the middle all day. They start near their work now, and a large watch walks more of the wall",
-  "Update 27, 27.1 and 27.2 can play together, but only 27.2 sees the new walls and roofs"
+  "Big towns run faster and hitch far less. Nothing near you looks any different",
+  "Change the style of many pieces at once: hold the right button with the hammer and choose Style. Walls, roofs, floors and foundations each have their own row, for the whole house or only the pieces you picked",
+  "Six kinds of floor: planked, wide plank, herringbone, parquet, chequered and inlaid. They go on floors, foundations and stilts, in wood and on stone",
+  "Fixed: a tower on a city wall could stay fenced off on one side, so you couldn't walk across it",
+  "Round Railing: fits the curved edge of a round floor or a round foundation, two to a quarter. It's with the other round pieces",
+  "The save every two minutes no longer freezes the picture, and songs load without a stutter",
+  "Herds of animals turn up one at a time instead of all in one frame",
+  "Fixed: some axe and pickaxe swings failed when the tree or rock had just gone",
+  "Everybody in a shared world needs Update 28"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.27.2/Harrowmarch-0.27.2-Windows.zip",
-  "size": 671138878,
-  "sha256": "9335850cfce2730d64c6868c871a46823124a46801f04a49897e98ff431d21df"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.28.0/Harrowmarch-0.28.0-Windows.zip",
+  "size": 684256078,
+  "sha256": "2866314d1155c0144749b956596ed8f37ae265cdcf1915911f7ab3a4b07fc8ee"
  },
  "files": [
   {
@@ -51,8 +55,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 597443636,
-   "sha256": "7401f1f1a04051b4afafdf4cf15dca88bcf487e042c410021e51991c3fa78b2f"
+   "size": 610635372,
+   "sha256": "15c58e3c499ae0d6eb2a09eb872cc3c68815dcb25f8dc7857e69164da9bdc28a"
   },
   {
    "path": "README.txt",
