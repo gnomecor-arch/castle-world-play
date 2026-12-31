@@ -1,26 +1,33 @@
 {
  "app": "ash-and-bell",
- "number": 39,
- "version": "0.28.0",
- "label": "Update 28",
- "net": "28",
+ "number": 40,
+ "version": "0.29.0",
+ "label": "Update 29",
+ "net": "29",
  "exe": "Harrowmarch.exe",
- "published": "2026-12-30",
+ "published": "2026-12-31",
  "notes": [
-  "Big towns run faster and hitch far less. Nothing near you looks any different",
-  "Change the style of many pieces at once: hold the right button with the hammer and choose Style. Walls, roofs, floors and foundations each have their own row, for the whole house or only the pieces you picked",
-  "Six kinds of floor: planked, wide plank, herringbone, parquet, chequered and inlaid. They go on floors, foundations and stilts, in wood and on stone",
-  "Fixed: a tower on a city wall could stay fenced off on one side, so you couldn't walk across it",
-  "Round Railing: fits the curved edge of a round floor or a round foundation, two to a quarter. It's with the other round pieces",
-  "The save every two minutes no longer freezes the picture, and songs load without a stutter",
-  "Herds of animals turn up one at a time instead of all in one frame",
-  "Fixed: some axe and pickaxe swings failed when the tree or rock had just gone",
-  "Everybody in a shared world needs Update 28"
+  "Carts and wagons you build, hitch your own horses to and drive. Load them by hand, rope the load down, and take the bends slowly. Wheels wear out and come off, and go back on with a pole and a hammer",
+  "The big wagon takes two horses, and one of them can be a friend's. It has room for five people and a box under the bench that locks",
+  "An old hay wagon, covered wagon or handcart you've already placed can be fitted out for the road. The handcart is one you push",
+  "A rowing boat, built by hand near the water: a keel, six ribs, eight planks, and tar in every seam. Miss a seam and she lets water in. Friends can work on her with you",
+  "Row alone, or sit two on the bench with an oar each. You can fish from her, load her and name her",
+  "A crane you walk round by hand. It lifts a boat onto a wagon, so you can take it over the hill to the sea. There's one on the first jetty in Merrow that anybody can use",
+  "Put a house on your wagon and fit it out with twelve things, from a bed to a bell. You wake up there, wherever it has got to",
+  "Or make it a shop. Let the side down, lay out goods and name your prices. People nearby buy from it while you're somewhere else",
+  "Wagons on the roads. Ride along for a coin, or help when there's a log across the road and people behind it",
+  "A new job on the duty board: the carter. With a cart, your town sends twice as much to market. Load it and drive it there yourself and it pays half as much again",
+  "Tar is new. Boil it out of wood at a fire, or buy it in Merrow",
+  "Fixed: signing in with your email. The button did nothing, so no code was ever sent and there was nowhere to type one. That was our fault, and it works now",
+  "Fixed: a hole you dug could refuse water and say it soaks straight in, however deep it was",
+  "Fixed: with several towns in a shared world, a friend's screen could leave some townspeople out of date, such as a tower guard with no bow or helmet",
+  "Not done yet: working carts and boats with your own hands in VR",
+  "Everybody in a shared world needs Update 29"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.28.0/Harrowmarch-0.28.0-Windows.zip",
-  "size": 684256078,
-  "sha256": "2866314d1155c0144749b956596ed8f37ae265cdcf1915911f7ab3a4b07fc8ee"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.29.0/Harrowmarch-0.29.0-Windows.zip",
+  "size": 690621484,
+  "sha256": "dfa90e55814138644d9171b9f342e33c14ec0700216668f70cf01b8188de2380"
  },
  "files": [
   {
@@ -55,8 +62,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 610635372,
-   "sha256": "15c58e3c499ae0d6eb2a09eb872cc3c68815dcb25f8dc7857e69164da9bdc28a"
+   "size": 617075956,
+   "sha256": "4e1ef81b17574bf6bc7e3dfa6ea49a81eb012fd1e30941b55d54cad41cf4eb40"
   },
   {
    "path": "README.txt",

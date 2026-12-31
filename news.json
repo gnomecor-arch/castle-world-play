@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-29",
+      "date": "2026-12-31",
+      "kind": "Update",
+      "title": "Carts, wagons and a boat you build yourself",
+      "text": "Hitch your own horses to a wagon, load it by hand and drive it anywhere. Put a house on it and live there, or let the side down and sell from it. Build a rowing boat plank by plank, and crane her onto the wagon if you want her on the sea. Everybody in a shared world needs this update.",
+      "url": "update-29.html"
+    },
+    {
       "id": "update-28",
       "date": "2026-12-30",
       "kind": "Update",
@@ -314,5 +322,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.28.0"
+  "latest": "0.29.0"
 }

@@ -212,8 +212,8 @@ const Preloader = /** @constructor */ function () { // eslint-disable-line no-un
 
 	this.loadPromise = function (file, fileSize, raw = false) {
 		/*parts*/ if (file === 'index.pck') {
-			const parts = [['index.part-c529830e68a7.pck', 0, 80000000], ['index.part-f313626fc64b.pck', 80000000, 50411628]];
-			const whole = new Uint8Array(130411628);
+			const parts = [['index.part-58cc390481a7.pck', 0, 80000000], ['index.part-969a75d04de7.pck', 80000000, 52787028]];
+			const whole = new Uint8Array(132787028);
 			return Promise.all(parts.map((p) => retry(loadFetch.bind(null, p[0], loadingFiles, p[2], false), DOWNLOAD_ATTEMPTS_MAX).then((b) => {
 				if (b.byteLength !== p[2]) return Promise.reject(new Error('The game did not arrive whole. Load the page again.'));
 				whole.set(new Uint8Array(b), p[1]);
