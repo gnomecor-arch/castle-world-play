@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-30",
+      "date": "2026-12-31",
+      "kind": "Update",
+      "title": "Build a house on a boat",
+      "text": "Build a hull by the water, put a house on the deck and live there. Hook floats to her sides, tie up to four boats together with planks across, and mind the holes. If she sinks you can get her back with everything on her. Everybody in a shared world needs this update.",
+      "url": "update-30.html"
+    },
+    {
       "id": "update-29",
       "date": "2026-12-31",
       "kind": "Update",
@@ -322,5 +330,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.29.0"
+  "latest": "0.30.0"
 }
