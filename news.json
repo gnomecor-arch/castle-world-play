@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-30-1",
+      "date": "2027-01-01",
+      "kind": "Update",
+      "title": "People move in again",
+      "text": "A town without a library could stop getting newcomers for good. Not any more. Brewers do a full day's work, you choose what your market runners sell, friends show on the map wherever they are, and you can get at the dragon's eggs without sliding off the mountain.",
+      "url": "changelog.html#update-30-1"
+    },
+    {
       "id": "update-30",
       "date": "2026-12-31",
       "kind": "Update",
@@ -330,5 +338,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.30.0"
+  "latest": "0.30.1"
 }

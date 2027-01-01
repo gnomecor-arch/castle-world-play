@@ -1,30 +1,25 @@
 {
  "app": "ash-and-bell",
- "number": 41,
- "version": "0.30.0",
- "label": "Update 30",
+ "number": 42,
+ "version": "0.30.1",
+ "label": "Update 30.1",
  "net": "30",
  "exe": "Harrowmarch.exe",
  "published": "2027-01-01",
  "notes": [
-  "Boat houses. Build the hull on a slip by the water, the way you built the rowing boat, then build on her deck with ordinary walls, floors, doors and roofs. She sails with the whole house on her",
-  "Steer her from the stern with a long oar. Hold E at the oar to say who else may build on her",
-  "Put a bed aboard and that's where you wake up, wherever she has got to",
-  "She minds weight. Load one side and she leans, and she tells you when she has had enough",
-  "Side floats: two a side and one at the bow. Build a porch on one, or plant tubs on it, then wind it up against the hull before you sail. What was on it is lashed under canvas",
-  "Tie boats together, up to four, and lay planks across. If the boats belong to different people, both have to agree",
-  "Boats get holes now. Patch them with wood and tar, and bail at the hatch while you still can",
-  "A boat that sinks isn't lost, and neither is anything on her. Dive and rope casks to her until she comes up, or pay the people in Merrow to fetch her",
-  "Moll's wheel. She has been stuck in that camp long enough. Ask her about it once you've heard about one of the lands. Ivo has a cart he doesn't want, too",
-  "In VR you do cart and boat work with your own hands: hauling, hammering, rowing. This hasn't been tried on a headset yet, so tell us what's wrong with it",
-  "Wheels, oars, hulls and winches make a noise, and the game tells you how each of these jobs works the first time you do it",
-  "Fixed: horses crept backwards out of their harness on every slope, and wagons on the road moved in jerks",
-  "Everybody in a shared world needs Update 30"
+  "Fixed: a town without a library could stop getting newcomers for good. The scholars' college took against it and told everybody to stay away, and nobody told you. It costs you a day now and then, no more, and the town cross says so",
+  "A town with plenty of empty beds fills up faster, up to three people a day",
+  "Brewers, cider makers and distillers work a full day. They make two, three or five batches depending on what you pay them. It used to be one",
+  "A Food page on the work board. See everything the town has to eat and drink, and press a thing to sell it or keep it. Market runners sell what you tell them, ale included",
+  "Friends are on your map wherever they are, not only on ground you've walked. People your town is at war with are still hidden",
+  "Fixed: the way into Old Skarra's hollow was so steep that you slid off it. And the egg you pick up is the one you get",
+  "Old Skarra can't be killed. The game tells you that now when you hit her",
+  "Update 30 and 30.1 can play together, but get 30.1 if you're going after the eggs"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.30.0/Harrowmarch-0.30.0-Windows.zip",
-  "size": 694267932,
-  "sha256": "d8c9bb135f727367ad039aae2495c4c51a23b322bdb8c787efa83f29451d146c"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.30.1/Harrowmarch-0.30.1-Windows.zip",
+  "size": 694274044,
+  "sha256": "6e54578bbcb7dd207cc6dadecc6bb1c85c3f9305fc990309f65ca4b1b3276475"
  },
  "files": [
   {
@@ -59,8 +54,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 620790752,
-   "sha256": "d761c995ef80cbf191c43ffd06745a48310272d07177c6c05a856bcad85b4d34"
+   "size": 620796496,
+   "sha256": "47858114a2ee9cf71ec95977a9e46887c14d6876e2b334b185afa7c54a00449e"
   },
   {
    "path": "README.txt",
