@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-31",
+      "date": "2027-01-01",
+      "kind": "Update",
+      "title": "Look at it from above",
+      "text": "Press O and play the whole game from above, with a screen of its own and roofs that lift off when you go in. The Oval at Crownhallow has been rebuilt too, with arches, real seats and stairs that go somewhere. Everybody in a shared world needs this update.",
+      "url": "update-31.html"
+    },
+    {
       "id": "update-30-1",
       "date": "2027-01-01",
       "kind": "Update",
@@ -338,5 +346,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.30.1"
+  "latest": "0.31.0"
 }

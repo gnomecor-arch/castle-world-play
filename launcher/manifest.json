@@ -1,25 +1,25 @@
 {
  "app": "ash-and-bell",
- "number": 42,
- "version": "0.30.1",
- "label": "Update 30.1",
- "net": "30",
+ "number": 43,
+ "version": "0.31.0",
+ "label": "Update 31",
+ "net": "31",
  "exe": "Harrowmarch.exe",
  "published": "2027-01-01",
  "notes": [
-  "Fixed: a town without a library could stop getting newcomers for good. The scholars' college took against it and told everybody to stay away, and nobody told you. It costs you a day now and then, no more, and the town cross says so",
-  "A town with plenty of empty beds fills up faster, up to three people a day",
-  "Brewers, cider makers and distillers work a full day. They make two, three or five batches depending on what you pay them. It used to be one",
-  "A Food page on the work board. See everything the town has to eat and drink, and press a thing to sell it or keep it. Market runners sell what you tell them, ale included",
-  "Friends are on your map wherever they are, not only on ground you've walked. People your town is at war with are still hidden",
-  "Fixed: the way into Old Skarra's hollow was so steep that you slid off it. And the egg you pick up is the one you get",
-  "Old Skarra can't be killed. The game tells you that now when you hit her",
-  "Update 30 and 30.1 can play together, but get 30.1 if you're going after the eggs"
+  "A view from above. Press O to look down on it all, and O or V to go back. The mouse is free, you face where you point, and a click strikes there",
+  "Roofs lift off when you go inside, and whatever stands between you and the camera opens up",
+  "It has a screen of its own: a belt you can click, a round map, your task, names, and how the other fellow is doing",
+  "You can build from up there. The wheel goes nearer and further, and holding the middle button turns the view. It steps aside for the forge, the oars and other handwork, and comes back",
+  "The view from above needs a mouse. It isn't on phones or headsets, and it stays out of the way of a controller",
+  "The Oval at Crownhallow is rebuilt. It has two storeys of arches, rows of seats you can walk up, stairs in the right places, a covered gallery, a gatehouse with two towers and a proper box for the king",
+  "The stone that remembers the winners stands outside by the gate now. It used to be inside the wall, which was no good to anybody",
+  "Everybody in a shared world needs Update 31"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.30.1/Harrowmarch-0.30.1-Windows.zip",
-  "size": 694274044,
-  "sha256": "6e54578bbcb7dd207cc6dadecc6bb1c85c3f9305fc990309f65ca4b1b3276475"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.31.0/Harrowmarch-0.31.0-Windows.zip",
+  "size": 694341818,
+  "sha256": "41dedbd5ea92de539c7601e3e7bb51ac57b77ba7259531bad62c4ba53a7c3d36"
  },
  "files": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 620796496,
-   "sha256": "47858114a2ee9cf71ec95977a9e46887c14d6876e2b334b185afa7c54a00449e"
+   "size": 620870356,
+   "sha256": "0a6e517903ac33842aedcb74bf57f7b43e91771e690fe10001df64778fec6426"
   },
   {
    "path": "README.txt",
