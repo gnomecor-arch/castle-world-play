@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "update-32",
+      "date": "2027-01-02",
+      "kind": "Update",
+      "title": "Put your name to it",
+      "text": "A crest and motto of your own on cloak, shield and banner. Bandits that block. Bigger towns, where people sleep in their beds and get up in the morning. Change your keys, and tell us when something breaks. Everybody in a shared world needs this update.",
+      "url": "update-32.html"
+    },
+    {
       "id": "update-31",
       "date": "2027-01-01",
       "kind": "Update",
@@ -346,5 +354,5 @@
       "url": "changelog.html#update-05"
     }
   ],
-  "latest": "0.31.0"
+  "latest": "0.32.0"
 }

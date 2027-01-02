@@ -1,25 +1,35 @@
 {
  "app": "ash-and-bell",
- "number": 43,
- "version": "0.31.0",
- "label": "Update 31",
- "net": "31",
+ "number": 44,
+ "version": "0.32.0",
+ "label": "Update 32",
+ "net": "32",
  "exe": "Harrowmarch.exe",
- "published": "2027-01-01",
+ "published": "2027-01-02",
  "notes": [
-  "A view from above. Press O to look down on it all, and O or V to go back. The mouse is free, you face where you point, and a click strikes there",
-  "Roofs lift off when you go inside, and whatever stands between you and the camera opens up",
-  "It has a screen of its own: a belt you can click, a round map, your task, names, and how the other fellow is doing",
-  "You can build from up there. The wheel goes nearer and further, and holding the middle button turns the view. It steps aside for the forge, the oars and other handwork, and comes back",
-  "The view from above needs a mouse. It isn't on phones or headsets, and it stays out of the way of a controller",
-  "The Oval at Crownhallow is rebuilt. It has two storeys of arches, rows of seats you can walk up, stairs in the right places, a covered gallery, a gatehouse with two towers and a proper box for the king",
-  "The stone that remembers the winners stands outside by the gate now. It used to be inside the wall, which was no good to anybody",
-  "Everybody in a shared world needs Update 31"
+  "Your own crest and motto. Tab, Character, Crest and motto: a pattern, one of twenty symbols and three colours. It goes on your cloak, your shield and any banner you press E on, and friends read the motto under your name",
+  "Fights are harder. Bandits keep their guard up, hold a blow back to catch you swinging early, and stop flinching if all you do is click. Gather a blow, bring something heavy, or get round the side",
+  "The longer a world goes on and the further you are from the Hold, the more of them have done this before. They hit harder and they carry more",
+  "Your swing takes half a step into it now, and steel on steel stops your arm",
+  "Townspeople sleep in their beds. In the morning they sit up, stretch, wash if the house has a washstand, eat something if there's a table, and walk to work, each at their own time",
+  "Players lie in the bed as well, instead of hanging off the end of it",
+  "Towns can be much bigger. The land grows with your people and you can buy more, up to 160 metres from the cross, as far as the neighbours and the Crown leave room",
+  "Big towns run smoother",
+  "A quest with more than one thing to do says all of them and marks all of them",
+  "A dragon's egg in your pack starts a quest that tells you how to hatch it",
+  "Runa Coalhand has the armoury smithy at Crownhallow. She only sells what she made herself, and she'll forge the same piece against you for money",
+  "Work beside a friend who's better at something and you learn it faster",
+  "Settings has your own keys, and a page for slower computers",
+  "Report a bug, on the title and in the pause menu. You can read all of it before it goes",
+  "Running out of breath makes you walk until you've got it back. You used to jog on the spot",
+  "A dodge keeps you safe for the dodge and not until you next set foot on the ground",
+  "Moll and Ivo say the cart story out loud",
+  "Everybody in a shared world needs Update 32"
  ],
  "package": {
-  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.31.0/Harrowmarch-0.31.0-Windows.zip",
-  "size": 694341818,
-  "sha256": "41dedbd5ea92de539c7601e3e7bb51ac57b77ba7259531bad62c4ba53a7c3d36"
+  "url": "https://github.com/gnomecor-arch/castle-world-play/releases/download/app-0.32.0/Harrowmarch-0.32.0-Windows.zip",
+  "size": 695493967,
+  "sha256": "a333c910f75d1cfde21a290d7041b54f20874edbf6148c58cec25ce0d43e7931"
  },
  "files": [
   {
@@ -54,8 +64,8 @@
   },
   {
    "path": "Harrowmarch.pck",
-   "size": 620870356,
-   "sha256": "0a6e517903ac33842aedcb74bf57f7b43e91771e690fe10001df64778fec6426"
+   "size": 622051940,
+   "sha256": "26a3ad27036022935cdbecb42c60dbe96d0ea897b0e55b015bdbe062bfb55164"
   },
   {
    "path": "README.txt",
